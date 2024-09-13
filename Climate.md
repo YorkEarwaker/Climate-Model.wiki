@@ -14,7 +14,11 @@
 
 The system context and conditions that produce weather and other related geological systemic events. The historical system context and conditions and the projected future system context and conditions. The historical weather record and the projected future weather record. 
 
-Climate is a set of emergent properties of a complex system understood via monism (physicalism, argument from naturalism - methodological and ontological) and methodological reductionism and empiricism and the scientific method by the academy and the disciplines of mathematics and metrology and physics and chemistry and biology and geology and meteorology and oceanography and hydrology and cryospherics and climatology and paleoclimatology and cartology and helioseismology and heliophysics so on and so forth. Climate is a set of emergent properties of the whole of the complex system earth which predicts the likelihood of behaviour events of the weather and other related geological system parts and other dependent biospheric system parts. For example behaviour events of climate dependent biospheric system parts may include extinction events. For example behaviour events of climate related geologocial system parts may include methane flux outgassing events which precede a biospheric system extinction event. Emergence of system properties and system behaviour relates to the system whole while methodological reductionism relates to the multilevel feedback loops of the system parts between the set of multiscale system parts and the system parts and the system whole. For example one part of the climate system whole on earth is the human brain part of the biospheric system. The human brain part is an emergent property of the evolution of the naked ape complex system whole caused by environmental feedback loops in a bounded climate system context. The human mind is an emergent property of the complex system human brain part of the complex system naked ape whole. Anthropogenic greenhouse gases and anthropogenic induced global warming are effects caused by the function of the human mind. 
+Climate is a set of emergent properties of a complex system understood via monism (physicalism, argument from naturalism - methodological and ontological) and methodological reductionism and empiricism and the scientific method by the academy and the disciplines of mathematics and metrology and physics and chemistry and biology and geology and meteorology and oceanography and hydrology and cryospherics and climatology and paleoclimatology and cartology and helioseismology and heliophysics so on and so forth. 
+
+Climate is a set of emergent properties of the whole of the complex system earth which predicts the likelihood of behaviour events of the weather and other related geological system parts and other dependent biospheric system parts. For example behaviour events of climate dependent biospheric system parts may include extinction events. For example behaviour events of climate related geologocial system parts may include methane flux outgassing events which precede a biospheric system extinction event. Emergence of system properties and system behaviour relates to the system whole while methodological reductionism relates to the multilevel feedback loops of the system parts between the set of multiscale system parts and the system parts and the system whole. 
+
+For example one part of the climate system whole on earth is the human brain part of the biospheric system. The human brain part is an emergent property of the evolution of the naked ape complex system whole caused by environmental feedback loops in a bounded climate system context. The human mind is an emergent property of the complex system human brain part of the complex system naked ape whole. Anthropogenic greenhouse gases and anthropogenic induced global warming are effects caused by the function of the human mind. 
 
 Atmospheric gas constituents by volume Nitrogen N2 78.09%, Oxygen O2 20.95%, and Argon Ar 0.93%, almost entirely transparent to solar and terrestrial radiation and those green house gases opaque to infrared radiation but still largely transparent to solar radiation. The atmosphere is the most important reservoir sink for anthropegenic green house gases in relation to global warming and climate change.
 
@@ -52,17 +56,17 @@ Plate tectonics. Lithosphere changes. Plasticity and the disappearing cryosphere
 
 *Thought Leaders*
 
-Arvid Högbom, WP <https://www.google.com/url?q=https%3A%2F%2Fen.wikipedia.org%2Fwiki%2FArvid_H%25C3%25B6gbom&sa=D&sntz=1&usg=AOvVaw1s3ZfqGbssSyBafst_0MnL>
+Arvid Högbom, WP <https://en.wikipedia.org/wiki/Arvid_H%C3%B6gbom>
 
-David Battisti, WP <https://www.google.com/url?q=https%3A%2F%2Fen.wikipedia.org%2Fwiki%2FDavid_Battisti&sa=D&sntz=1&usg=AOvVaw1SS6_fdqDlHOAmBi02zB2->
+David Battisti, WP <https://en.wikipedia.org%2Fwiki%2FDavid_Battisti>
 
 David Keeling, WP
 
 Eunice Foote, WP
 
-Guy Stewart Callendar, WP <https://www.google.com/url?q=https%3A%2F%2Fen.wikipedia.org%2Fwiki%2FGuy_Stewart_Callendar&sa=D&sntz=1&usg=AOvVaw3VeaG_bTWxE1pjbmLFpnGb>
+Guy Stewart Callendar, WP <https://en.wikipedia.org%2Fwiki%2FGuy_Stewart_Callendar>
 
-Iain Stewart, WP <https://www.google.com/url?q=https%3A%2F%2Fen.wikipedia.org%2Fwiki%2FIain_Stewart_%28geologist%29&sa=D&sntz=1&usg=AOvVaw2wSjuRb4UgsVZrMPTLR6Gr>
+Iain Stewart, WP <https://en.wikipedia.org%2Fwiki%2FIain_Stewart_%28geologist%29>
 
 Kevin Anderson, WP
 
