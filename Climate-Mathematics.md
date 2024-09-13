@@ -440,6 +440,8 @@ Work W, WP <https://en.wikipedia.org/wiki/Work_%28thermodynamics%29>
 
 /*Models*/
 
+Climate model https://en.wikipedia.org/wiki/Climate_model
+
 Idealised greenhouse model, https://en.wikipedia.org/wiki/Idealized_greenhouse_model
 
 Energy Balance Model EBM, https://en.wikipedia.org/wiki/Energy%2Bbalance%2Bmodel
