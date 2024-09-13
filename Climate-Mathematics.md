@@ -416,7 +416,7 @@ Speed of light c, WP
 
 /*Physics*/
 
-Stephen-Boltzmann law, WP <https://www.google.com/url?q=https%3A%2F%2Fen.wikipedia.org%2Fwiki%2FStefan%25E2%2580%2593Boltzmann_law&sa=D&sntz=1&usg=AOvVaw2Yd54nxOJJQ6pCmOttfdUP>
+Stephen-Boltzmann law, WP <https://en.wikipedia.org/wiki/Stefan%25E2%2580%2593Boltzmann_law>
 
 Plank radiation law, WP
 
@@ -426,21 +426,21 @@ Greenhouse gas GHG, WP
 
 /*Thermodynamics*/
 
-Energy E, WP <https://www.google.com/url?q=https%3A%2F%2Fen.wikipedia.org%2Fwiki%2FEnergy&sa=D&sntz=1&usg=AOvVaw2EVU5e66Kc96H3CLFZ2t1X>
+Energy E, WP <https://en.wikipedia.org/wiki/Energy>
 
-Enthalpy H, WP <https://www.google.com/url?q=https%3A%2F%2Fen.wikipedia.org%2Fwiki%2FEnthalpy&sa=D&sntz=1&usg=AOvVaw1m1P9XOOIEGH-OHlJFcHtd>
+Enthalpy H, WP <https://en.wikipedia.org/wiki/Enthalpy>
 
-Entropy S, WP <https://www.google.com/url?q=https%3A%2F%2Fen.wikipedia.org%2Fwiki%2FEntropy&sa=D&sntz=1&usg=AOvVaw1XhGVeIOBN6HXHbHdIZtj2>
+Entropy S, WP <https://en.wikipedia.org/wiki/Entropy>
 
 Heat Q, (radiant energy) WP
 
 Temperature T, (thermal energy) WP
 
-Work W, WP <https://www.google.com/url?q=https%3A%2F%2Fen.wikipedia.org%2Fwiki%2FWork_%28thermodynamics%29&sa=D&sntz=1&usg=AOvVaw1ONu1SZ06AZbIUuLZHU4RX>
+Work W, WP <https://Work_%28thermodynamics%29>
 
 /*Models*/
 
-Energy Balance Model EBM, Azimuth Project WS <https://www.google.com/url?q=https%3A%2F%2Fwww.azimuthproject.org%2Fazimuth%2Fshow%2FEnergy%2Bbalance%2Bmodel&sa=D&sntz=1&usg=AOvVaw3C2rNheTFXNNJjp-EIA7c1>
+Energy Balance Model EBM, Azimuth Project WS <https://en.wikipedia.org/wiki/Energy%2Bbalance%2Bmodel>
 
 Zero Dimensional EBM, 
 
@@ -456,11 +456,11 @@ GFDL CM, Princton,
 
 /*Mathematics*/
 
-Linearization, WP <https://www.google.com/url?q=https%3A%2F%2Fen.wikipedia.org%2Fwiki%2FLinearization&sa=D&sntz=1&usg=AOvVaw1QgdOdWnVJEkJe14nLsOxQ>
+Linearization, WP <https://en.wikipedia.org/wiki/Linearization>
 
 /*Economics*/
 
-Jevons paradox, WP <https://www.google.com/url?q=https%3A%2F%2Fen.wikipedia.org%2Fwiki%2FJevons_paradox&sa=D&sntz=1&usg=AOvVaw3Eyj4JuelN7IMAUqdrTREi>
+Jevons paradox, WP <https://en.wikipedia.org/wiki/Jevons_paradox>
 
 Moral hazard, WP
 
