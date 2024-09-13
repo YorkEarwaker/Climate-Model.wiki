@@ -32,7 +32,7 @@ Emergency Management and Repair.
 
 United Nations
 
-UNDP, WS <https://www.google.com/url?q=https%3A%2F%2Fwww.undp.org%2F&sa=D&sntz=1&usg=AOvVaw2hfJ50XlymD1CzbIsdR_wO>
+UNDP, WS <https://www.undp.org/>
 
 World Weather Research Programme, WS <WWRP, >
 
@@ -48,19 +48,19 @@ International Union of Geological Sciences
 
 /*Third Party*/
 
-Global Challenges Foundation, WS <https://www.google.com/url?q=https%3A%2F%2Fglobalchallenges.org%2F&sa=D&sntz=1&usg=AOvVaw2IY31djDnXzXRKiTPN6Uae> <gcf, >
+Global Challenges Foundation, WS <https://globalchallenges.org/> <gcf, >
 
 /*Earth Systems Science*/
 
 /Climate/Meteorology/
 
-Bureau of Meteorology, WS <http://www.google.com/url?q=http%3A%2F%2Fwww.bom.gov.au%2F&sa=D&sntz=1&usg=AOvVaw3jqFjOMuZ1dU9n4O7n4xCD>, WP, YT <https://www.youtube.com/Bureau%20of%20Meteorology>
+Bureau of Meteorology, WS <http://www.bom.gov.au/>, WP, YT <https://www.youtube.com/Bureau%20of%20Meteorology>
 
-Met Office, WS <https://www.google.com/url?q=https%3A%2F%2Fwww.metoffice.gov.uk%2F&sa=D&sntz=1&usg=AOvVaw1Dp_KVDn7scUVNrsLIHMU7>, WP, YT <https://www.youtube.com/user/TheMetOffice>
+Met Office, WS <https://www.metoffice.gov.uk/>, WP, YT <https://www.youtube.com/user/TheMetOffice>
 
 NOAA, WS, WP, YT
 
-World Meteorological Organisation, WS <https://www.google.com/url?q=https%3A%2F%2Fpublic.wmo.int%2Fen&sa=D&sntz=1&usg=AOvVaw1M56Cw_PWlSaYd6CP1QOi->, WP, YT
+World Meteorological Organisation, WS <https://public.wmo.int/en>, WP, YT
 
 ...
 
@@ -68,7 +68,7 @@ World Meteorological Organisation, WS <https://www.google.com/url?q=https%3A%2F%
 
 /*Economics (Global Commons)*/
 
-Elinor Ostrom, WP <https://www.google.com/url?q=https%3A%2F%2Fen.wikipedia.org%2Fwiki%2FElinor_Ostrom&sa=D&sntz=1&usg=AOvVaw0UVva2zctDKH31MsenwJK_>
+Elinor Ostrom, WP <https://en.wikipedia.org/wiki/Elinor_Ostrom>
 
 /*Legal (Global Commons)*/
 
@@ -106,7 +106,7 @@ Alex Pazaitis
 
 /*Accounting (Financial)*/
 
-William McCarthy, WP, WS <https://www.google.com/url?q=https%3A%2F%2Fbroad.msu.edu%2Fprofile%2Fmccarth4%2F&sa=D&sntz=1&usg=AOvVaw04gKb4XsLi1fZWQWW58fbq>  <REA, >
+William McCarthy, WP, WS <https://broad.msu.edu/profile/mccarth4/>  <REA, >
 
 /*Planetary Boundaries*/
 
