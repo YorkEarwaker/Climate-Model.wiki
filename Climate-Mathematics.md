@@ -378,15 +378,15 @@ Planned retreat.
 
 /*Core*/
 
-Advection, WP <https://www.google.com/url?q=https%3A%2F%2Fen.wikipedia.org%2Fwiki%2FAdvection&sa=D&sntz=1&usg=AOvVaw28ZDEHBYq_Tyk3NSeeCskl>
+Advection, WP <https://en.wikipedia.org/wiki/Advection>
 
-Black Body, WP <https://www.google.com/url?q=https%3A%2F%2Fen.wikipedia.org%2Fwiki%2FBlack_body&sa=D&sntz=1&usg=AOvVaw2LxQzsp_uBf8h5ZyVYOVD7>
+Black Body, WP <https://en.wikipedia.org/wiki/Black_body>
 
-Emissivity, WP <https://www.google.com/url?q=https%3A%2F%2Fen.wikipedia.org%2Fwiki%2FEmissivity&sa=D&sntz=1&usg=AOvVaw3My0HiPtBEfrhqpEPmIX6p>
+Emissivity, WP <https://en.wikipedia.org/wiki/Emissivity>
 
 Equilibrium Climate Sensitivity ECS, WP
 
-Solar Constant, WP <https://www.google.com/url?q=https%3A%2F%2Fen.wikipedia.org%2Fwiki%2FSolar_constant&sa=D&sntz=1&usg=AOvVaw3buTBUSAXcuAb7AepzEa9R>
+Solar Constant, WP <https://en.wikipedia.org/wiki/Solar_constant>
 
 /*Systems*/
 
@@ -398,7 +398,7 @@ Systems science, WP
 
 Celsius, WP
 
-Joule, WP <https://www.google.com/url?q=https%3A%2F%2Fen.wikipedia.org%2Fwiki%2FJoule&sa=D&sntz=1&usg=AOvVaw26pLUz6D2oHXpaKhGD2mmF>
+Joule, WP <https://en.wikipedia.org/wiki/Joule>
 
 Kelvin, WP
 
