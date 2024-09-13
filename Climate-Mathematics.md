@@ -446,8 +446,6 @@ Idealised greenhouse model, https://en.wikipedia.org/wiki/Idealized_greenhouse_m
 
 Energy Balance Model EBM, https://en.wikipedia.org/wiki/Energy%2Bbalance%2Bmodel
 
-Azimuth Project WS https://johncarlosbaez.wordpress.com/about/ GH <https://github.com/azimuth-project>
-
 Zero Dimensional EBM, 
 
 One Dimensional EBM, 
@@ -473,6 +471,8 @@ Moral hazard, WP
 Negative externalities, WP
 
 /* Open Source */
+
+Azimuth Project WS https://johncarlosbaez.wordpress.com/about/ GH <https://github.com/azimuth-project>
 
 Open-source tools for the modelling and management of climate change risks https://www.eiopa.europa.eu/tools-and-data/open-source-tools-modelling-and-management-climate-change-risks_en
 
