@@ -58,35 +58,35 @@ Plate tectonics. Lithosphere changes. Plasticity and the disappearing cryosphere
 
 Arvid Högbom, WP <https://en.wikipedia.org/wiki/Arvid_H%C3%B6gbom>
 
-David Battisti, WP <https://en.wikipedia.org%2Fwiki%2FDavid_Battisti>
+David Battisti, WP <https://en.wikipedia.org/wiki/David_Battisti>
 
 David Keeling, WP
 
 Eunice Foote, WP
 
-Guy Stewart Callendar, WP <https://en.wikipedia.org%2Fwiki%2FGuy_Stewart_Callendar>
+Guy Stewart Callendar, WP <https://en.wikipedia.org/wiki/Guy_Stewart_Callendar>
 
-Iain Stewart, WP <https://en.wikipedia.org%2Fwiki%2FIain_Stewart_%28geologist%29>
+Iain Stewart, WP <https://en.wikipedia.org/wiki/Iain_Stewart_%28geologist%29>
 
 Kevin Anderson, WP
 
-James Croll, WP <https://www.google.com/url?q=https%3A%2F%2Fen.wikipedia.org%2Fwiki%2FJames_Croll&sa=D&sntz=1&usg=AOvVaw0DgqsBddI4O8SJKV8NbbYb>
+James Croll, WP <https://en.wikipedia.org/wiki/James_Croll>
 
 James Hansen, WP
 
-Jan Ingenhousz, WP <https://www.google.com/url?q=https%3A%2F%2Fen.wikipedia.org%2Fwiki%2FJan_Ingenhousz&sa=D&sntz=1&usg=AOvVaw3uw4G1-3mw2bX0aetxf_R_>
+Jan Ingenhousz, WP <https://en.wikipedia.org/wiki/Jan_Ingenhousz>
 
 Jared Diamond, WP
 
-John Tyndall, WP <https://www.google.com/url?q=https%3A%2F%2Fen.wikipedia.org%2Fwiki%2FJohn_Tyndall&sa=D&sntz=1&usg=AOvVaw1mIdGwRYnBedZZSE3r3I6E>
+John Tyndall, WP <https://en.wikipedia.org/wiki/John_Tyndall>
 
-Joseph Fourier, WP <https://www.google.com/url?q=https%3A%2F%2Fen.wikipedia.org%2Fwiki%2FJoseph_Fourier&sa=D&sntz=1&usg=AOvVaw1hvzSQKznsTvbcXKTAkX82>
+Joseph Fourier, WP <https://en.wikipedia.org/wiki/Joseph_Fourier>
 
-Jule Charney, WP <https://www.google.com/url?q=https%3A%2F%2Fen.wikipedia.org%2Fwiki%2FJule_Gregory_Charney&sa=D&sntz=1&usg=AOvVaw2lbDMruEeZMyu-MgtwApVb>
+Jule Charney, WP <https://en.wikipedia.org/wiki/Jule_Gregory_Charney>
 
 Michael Mann, WP
 
-Milutin Milanković, WP <https://www.google.com/url?q=https%3A%2F%2Fen.wikipedia.org%2Fwiki%2FMilutin_Milankovi%25C4%2587&sa=D&sntz=1&usg=AOvVaw2muzW9vN4NOZ9H-Y-nWrAM>
+Milutin Milanković, WP <https://en.wikipedia.org/wiki/Milutin_Milankovi%C4%87>
 
 Roger Revelle, WP
 
@@ -94,17 +94,17 @@ Svante Arrhenius, WP <https://www.youtube.com/watch?v=06ZkcOqT76M>
 
 *Organisations*
 
-Climate Econometrics, WS <https://www.google.com/url?q=https%3A%2F%2Fwww.climateeconometrics.org%2F&sa=D&sntz=1&usg=AOvVaw2L2icVnSRCM0f1ekv-LfkR>
+Climate Econometrics, WS <https://www.climateeconometrics.org/>
 
 Global Commission on Adaptation (GCA)
 
 EU Finance, WS
 
-UNEP FI, WS <https://www.google.com/url?q=https%3A%2F%2Fwww.unepfi.org%2Fnews%2Fthemes%2Fclimate-change%2Funep-fi-launches-paper-on-adaptation-finance-for-the-global-commission-on-adaptation%2F&sa=D&sntz=1&usg=AOvVaw325CnDK-iAVLXz4_rtZE7w>
+UNEP FI, WS <https://www.unepfi.org/news/themes/climate-change/unep-fi-launches-paper-on-adaptation-finance-for-the-global-commission-on-adaptation/>
 
 *Standards*
 
-Open Footprint, Open Group, WS <https://www.google.com/url?q=https%3A%2F%2Fwww.opengroup.org%2Fopenfootprint-forum&sa=D&sntz=1&usg=AOvVaw13UjCBUtM-mxF4QNynsqYg> <global warming footprint data management. storing, defining, and accessing Green House Gasses (GHG) scope data, >
+Open Footprint, Open Group, WS <https://www.opengroup.org/openfootprint-forum> <global warming footprint data management. storing, defining, and accessing Green House Gasses (GHG) scope data, >
 
 Emissions Transparency Data, PIDX, WS
 
@@ -112,17 +112,17 @@ Emissions Transparency Data, PIDX, WS
 
 /Geology/
 
-Climate and Time in their Geological Relations, A Theory of Secular Changes of the Earth's Climate, 1875, James Croll, IA <https://www.google.com/url?q=https%3A%2F%2Farchive.org%2Fdetails%2Fclimateandtimei00crolgoog%2Fpage%2Fn11&sa=D&sntz=1&usg=AOvVaw0RLr9yPgPgXgp5N1HmgSw9>
+Climate and Time in their Geological Relations, A Theory of Secular Changes of the Earth's Climate, 1875, James Croll, IA <https://archive.org/details/climateandtimei00crolgoog/page/>
 
 The Physics of Glaciers, 12 June 2010, Kurt Cuffey (Author), Academic Press; 4 edition (12 Jun. 2010), ISBN-10: 0123694612, ISBN-13: 978-0123694614
 
 /Anthropogenic/
 
-Shock Waves : Managing the Impacts of Climate Change on Poverty, 2016, Hallegatte, Stephane; Bangalore, Mook; Bonzanigo, Laura; Fay, Marianne; Kane, Tamaro; Narloch, Ulf; Rozenberg, Julie; Treguer, David; Vogt-Schilb, Adrien. Climate Change and Development;. Washington, DC: World Bank. © World Bank. https://openknowledge.worldbank.org/handle/10986/22787 License: CC BY 3.0 IGO, WS <https://www.google.com/url?q=https%3A%2F%2Fopenknowledge.worldbank.org%2Fhandle%2F10986%2F22787&sa=D&sntz=1&usg=AOvVaw15eoNxWi-3h6tthhgXNB0t>
+Shock Waves : Managing the Impacts of Climate Change on Poverty, 2016, Hallegatte, Stephane; Bangalore, Mook; Bonzanigo, Laura; Fay, Marianne; Kane, Tamaro; Narloch, Ulf; Rozenberg, Julie; Treguer, David; Vogt-Schilb, Adrien. Climate Change and Development;. Washington, DC: World Bank. © World Bank. https://openknowledge.worldbank.org/handle/10986/22787 License: CC BY 3.0 IGO, WS <https://openknowledge.worldbank.org/handle/10986/22787>
 
 *Papers*
 
-Global Fossil Fuel Subsidies Remain Large: An Update Based on Country-Level Estimates,  2 May 2019, David Coady, Ian Parry, Nghia-Piotr Le, Baoping Shang, IMF, WS <https://www.google.com/url?q=https%3A%2F%2Fwww.imf.org%2Fen%2FPublications%2FWP%2FIssues%2F2019%2F05%2F02%2FGlobal-Fossil-Fuel-Subsidies-Remain-Large-An-Update-Based-on-Country-Level-Estimates-46509&sa=D&sntz=1&usg=AOvVaw1JODHhIVSgmeOVZEZXJK-_>
+Global Fossil Fuel Subsidies Remain Large: An Update Based on Country-Level Estimates,  2 May 2019, David Coady, Ian Parry, Nghia-Piotr Le, Baoping Shang, IMF, WS <https://www.imf.org/en/Publications/WP/Issues/2019/05/02/Global-Fossil-Fuel-Subsidies-Remain-Large-An-Update-Based-on-Country-Level-Estimates-46509>
 
 The match between climate services demands and Earth System Models, December 2018, Bartvan den Hurk, Chris Hewitt, Daniela Jacob, Janette Bessembinder, Francisco Doblas-Reyesd, Ralf Döscher, Elsevier, Climate Services, Volume 12, December 2018, Pages 59-63, https://doi.org/10.1016/j.cliser.2018.11.002, WS <https://www.google.com/url?q=https%3A%2F%2Fwww.sciencedirect.com%2Fscience%2Farticle%2Fpii%2FS2405880718300116%3Fvia%253Dihub&sa=D&sntz=1&usg=AOvVaw2rGRKTeonHPMfiCOAZ797K>
 
