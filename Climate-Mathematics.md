@@ -436,11 +436,15 @@ Heat Q, (radiant energy) WP
 
 Temperature T, (thermal energy) WP
 
-Work W, WP <https://Work_%28thermodynamics%29>
+Work W, WP <https://en.wikipedia.org/wiki/Work_%28thermodynamics%29>
 
 /*Models*/
 
-Energy Balance Model EBM, Azimuth Project WS <https://en.wikipedia.org/wiki/Energy%2Bbalance%2Bmodel>
+Idealised greenhouse model, https://en.wikipedia.org/wiki/Idealized_greenhouse_model
+
+Energy Balance Model EBM, https://en.wikipedia.org/wiki/Energy%2Bbalance%2Bmodel
+
+Azimuth Project WS https://johncarlosbaez.wordpress.com/about/ GH <https://github.com/azimuth-project>
 
 Zero Dimensional EBM, 
 
@@ -465,5 +469,9 @@ Jevons paradox, WP <https://en.wikipedia.org/wiki/Jevons_paradox>
 Moral hazard, WP
 
 Negative externalities, WP
+
+/* Open Source */
+
+Open-source tools for the modelling and management of climate change risks https://www.eiopa.europa.eu/tools-and-data/open-source-tools-modelling-and-management-climate-change-risks_en
 
 /"But you can't make people listen. They have to come round in their own time, wondering what happened and why the world blew up around them. It can't last." - Ray Bradbury, Fahrenheit 451/
