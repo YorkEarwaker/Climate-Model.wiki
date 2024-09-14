@@ -185,51 +185,51 @@ Breaking the Chains of Open Innovation: Post-Blockchain and the Case of Sensoric
 
 /*Earth Systems Science*/
 
-SuSo Symposium 2020 - Digital Keynote Lecture by prof. dr. Will Steffen, 19 November 2020, Sustainable Society, YT <https://www.youtube.com/watch?v=8xyntmV5CRg&ab_channel=SustainableSociety>
+SuSo Symposium 2020 - Digital Keynote Lecture by prof. dr. Will Steffen, 19 November 2020, Sustainable Society, [YT](https://www.youtube.com/watch?v=8xyntmV5CRg&ab_channel=SustainableSociety)
 
 /*Economics*/
 
-Understanding the REA / value flows model: Lynn Foster of Mikorizal, 24 October 2019, Lowimpact TV, part 1 YT <https://www.youtube.com/watch?v=FU9mf3q8SL4&ab_channel=LowimpactTV>, part 2 YT
+Understanding the REA / value flows model: Lynn Foster of Mikorizal, 24 October 2019, Lowimpact TV, part 1 [YT](https://www.youtube.com/watch?v=FU9mf3q8SL4&ab_channel=LowimpactTV), part 2 YT
 
 /*Financial Services*/
 
 /Capx Opex/
 
-IN FULL: Queensland’s flood emergency death toll rises to 10, ABC News, YT <https://www.youtube.com/watch?v=ihf4oWjXgac&list=PLn2RjxYNpcawk9ujSTPPSCtnwdYO6ebsQ&ab_channel=ABCNews%28Australia%29> <#ABCNews #ABCNewsAustralia
+IN FULL: Queensland’s flood emergency death toll rises to 10, ABC News, [YT](https://www.youtube.com/watch?v=ihf4oWjXgac&list=PLn2RjxYNpcawk9ujSTPPSCtnwdYO6ebsQ&ab_channel=ABCNews%28Australia%29) <#ABCNews #ABCNewsAustralia
 
 >
 
 /Insurance/
 
-Queensland insurers say 2022 flood disaster is worse than 2011, 4 March 2022, 7NEWS, YT <https://www.youtube.com/watch?v=3hJIw_3tVwk&ab_channel=7NEWSAustralia> <#7NEWS
+Queensland insurers say 2022 flood disaster is worse than 2011, 4 March 2022, 7NEWS, [YT](https://www.youtube.com/watch?v=3hJIw_3tVwk&ab_channel=7NEWSAustralia) <#7NEWS
 
  >
 
-Flood insurance costs set to run into billions of dollars, 3 March 2022, The Business, ABC News, YT <https://www.youtube.com/watch?v=BcNhQG1tjak&list=PLn2RjxYNpcawk9ujSTPPSCtnwdYO6ebsQ&ab_channel=ABCNews%28Australia%29> <#ABCNews, #ABCNewsAustralia, >
+Flood insurance costs set to run into billions of dollars, 3 March 2022, The Business, ABC News, [YT](https://www.youtube.com/watch?v=BcNhQG1tjak&list=PLn2RjxYNpcawk9ujSTPPSCtnwdYO6ebsQ&ab_channel=ABCNews%28Australia%29) <#ABCNews, #ABCNewsAustralia, >
 
-Concerns for flood insurance loophole after 2022 Queensland disaster, 3 March 2022, 7NEWS, YT <https://www.youtube.com/watch?v=-htlzexDcFI&ab_channel=7NEWSAustralia>
+Concerns for flood insurance loophole after 2022 Queensland disaster, 3 March 2022, 7NEWS, [YT](https://www.youtube.com/watch?v=-htlzexDcFI&ab_channel=7NEWSAustralia)
 
 /*Floods*/
 
-@IPCC_CH #IPCC is in the middle of a two-week virtual meeting to approve our next #ClimateReport on impacts, adaptation & vulnerability. IPCC’s Debra Roberts speaks about #climatechange & why this report is important for peoples’ lives. The report is due for release on 28 Feb., 19 February 2022, IPCC, TW <https://www.google.com/url?q=https%3A%2F%2Ftwitter.com%2FIPCC_CH%2Fstatus%2F1495043509405032462%3Fcxt%3DHHwWnIC53dKJu78pAAAA&sa=D&sntz=1&usg=AOvVaw1m_iq5xBzSUWmYDqQ4rr1h>
+@IPCC_CH #IPCC is in the middle of a two-week virtual meeting to approve our next #ClimateReport on impacts, adaptation & vulnerability. IPCC’s Debra Roberts speaks about #climatechange & why this report is important for peoples’ lives. The report is due for release on 28 Feb., 19 February 2022, IPCC, [TW](https://twitter.com%2FIPCC_CH%2Fstatus%2F1495043509405032462%3Fcxt%3DHHwWnIC53dKJu78pAAAA)
 
 /*Habitat Loss <human habitable zone, sink environment, >*/
 
-At least 2,000 homes declared ‘uninhabitable’ due to flooding in NSW north-east regions, 7 March 2022, ABC News, YT <https://www.youtube.com/watch?v=0rxG3Cw98Us&ab_channel=ABCNews%28Australia%29> <#ABCNews #ABCNewsAustralia, human habitable zone diminishing, >
+At least 2,000 homes declared ‘uninhabitable’ due to flooding in NSW north-east regions, 7 March 2022, ABC News, [YT](hhttps://www.youtube.com/watch?v=0rxG3Cw98Us&ab_channel=ABCNews%28Australia%29) <#ABCNews #ABCNewsAustralia, human habitable zone diminishing, >
 
-Special report: Brisbane, the city built on a floodplain, 6 March 2022, ABC News, YT <https://www.youtube.com/watch?v=6RchUlqCDk4&ab_channel=ABCNews%28Australia%29> <#ABCNews #ABCNewsAustralia, >
+Special report: Brisbane, the city built on a floodplain, 6 March 2022, ABC News, [YT](hhttps://www.youtube.com/watch?v=6RchUlqCDk4&ab_channel=ABCNews%28Australia%29) <#ABCNews #ABCNewsAustralia, >
 
 /Invasive Species/
 
-Ants and the Anthropocene, 10 March 2022, Mark Moffett, CARTA, UCTV, YT <https://www.google.com/url?q=https%3A%2F%2Fwww.uctv.tv%2Fcarta-past-present-and-future%2F&sa=D&sntz=1&usg=AOvVaw2dasI2OmvALxBPB14Z7eic> 
+Ants and the Anthropocene, 10 March 2022, Mark Moffett, CARTA, UCTV, [YT](hhttps://www.google.com/url?q=https%3A%2F%2Fwww.uctv.tv%2Fcarta-past-present-and-future%2F&sa=D&sntz=1&usg=AOvVaw2dasI2OmvALxBPB14Z7eic)
 
 /*Global Commons <Geosphere, climate drivers, >*/
 
 /Atmosphere <//Jet Stream, >/
 
-How jet streams affect our weather: an in-depth guide, 20 April 2021, Learn About Weather, Met Office, YT <https://www.youtube.com/watch?v=5wCq2Y9CB6Y&ab_channel=MetOffice-LearnAboutWeather>
+How jet streams affect our weather: an in-depth guide, 20 April 2021, Learn About Weather, Met Office, [YT](hhttps://www.youtube.com/watch?v=5wCq2Y9CB6Y&ab_channel=MetOffice-LearnAboutWeather)
 
-What is the jet stream and how does it affect the weather?, 29 May 2018, Learn About Weather, Met Office, YT <https://www.youtube.com/watch?v=Lg91eowtfbw&ab_channel=MetOffice-LearnAboutWeather>
+What is the jet stream and how does it affect the weather?, 29 May 2018, Learn About Weather, Met Office, [YT](hhttps://www.youtube.com/watch?v=Lg91eowtfbw&ab_channel=MetOffice-LearnAboutWeather)
 
 /Cryosphere <>/
 
@@ -241,15 +241,15 @@ What is the jet stream and how does it affect the weather?, 29 May 2018, Learn A
 
 /Oceans <Atlantic Overturn Circulation, >/
 
-The Atlantic Overturning Circulation, 14 April 2021, Stefan Rahmstorf, Earth System Analysis, Potsdam Institute, YT <https://www.youtube.com/watch?v=6wFsibz5kvw&ab_channel=EarthSystemAnalysis-PotsdamInstitute>
+The Atlantic Overturning Circulation, 14 April 2021, Stefan Rahmstorf, Earth System Analysis, Potsdam Institute, [YT](hhttps://www.youtube.com/watch?v=6wFsibz5kvw&ab_channel=EarthSystemAnalysis-PotsdamInstitute)
 
-Is the Gulf Stream System Slowing?, 10 October 2016, Stefan Rahmstorf, the Earth101 lecture, Earth 101, YT <https://www.youtube.com/watch?v=EmiVhT5cHpw&ab_channel=Earth101>
+Is the Gulf Stream System Slowing?, 10 October 2016, Stefan Rahmstorf, the Earth101 lecture, Earth 101, [YT](hhttps://www.youtube.com/watch?v=EmiVhT5cHpw&ab_channel=Earth101)
 
-Deep Ocean Circulation in the North Atlantic and Rapid Climate Change During the Last Ice Age, 3 December 2014, Jerry McManus, Yale University, YT <https://www.youtube.com/watch?v=J-YW8Y0ooPg&ab_channel=YaleUniversity>
+Deep Ocean Circulation in the North Atlantic and Rapid Climate Change During the Last Ice Age, 3 December 2014, Jerry McManus, Yale University, [YT](hhttps://www.youtube.com/watch?v=J-YW8Y0ooPg&ab_channel=YaleUniversity)
 
 /Oceans <Sea level rise, >/
 
-“Rising Seas: How Fast, How Far?”, 14 Nov 2016,  Stefan Rahmstorf, the Earth101 lecture, Earth 101, YT <https://www.youtube.com/watch?v=vhLOZ_bbgzQ&ab_channel=Earth101>
+“Rising Seas: How Fast, How Far?”, 14 Nov 2016,  Stefan Rahmstorf, the Earth101 lecture, Earth 101, [YT](hhttps://www.youtube.com/watch?v=vhLOZ_bbgzQ&ab_channel=Earth101)
 
 /Temperature <wet bulb conditions, heat stress, desertification, >/
 
@@ -259,7 +259,7 @@ Deep Ocean Circulation in the North Atlantic and Rapid Climate Change During the
 
 /Biodiversity// <//Mass extinctions//, //species loss, //poverty, habitat// loss, //>/
 
-Saving a Pangolin's Life, 3 Mar 2022, Natural World, BBC Earth, YT <https://www.youtube.com/watch?v=_8JWIhD628Y&ab_channel=BBCEarth><#NaturalWorld #BBCEarth >
+Saving a Pangolin's Life, 3 Mar 2022, Natural World, BBC Earth, [YT](hhttps://www.youtube.com/watch?v=_8JWIhD628Y&ab_channel=BBCEarth)<#NaturalWorld #BBCEarth >
 
 ...
 
@@ -267,7 +267,7 @@ Saving a Pangolin's Life, 3 Mar 2022, Natural World, BBC Earth, YT <https://www.
 
 /Agriculture <//Global grain baskets, wheat,// barley,// //food security, political disruption, >/
 
-Climate change and Global Food Security, 6 November 2014, David Battisti, The University of Edinburgh, YT <https://www.youtube.com/watch?v=KPfJvZ9TfPQ&ab_channel=TheUniversityofEdinburgh>
+Climate change and Global Food Security, 6 November 2014, David Battisti, The University of Edinburgh, [YT](hhttps://www.youtube.com/watch?v=KPfJvZ9TfPQ&ab_channel=TheUniversityofEdinburgh)
 
 Argentina, <todo: find relevant media on risks and impacts etc >
 
@@ -275,7 +275,7 @@ Canada, <todo: find relevant media on risks and impacts etc >
 
 Ukraine, <todo: find relevant media on risks and impacts etc >
 
-Unpacking the IPCC Report: Climate Change and the Way Forward, 1 March 2022, Carnegie Europe, WS <https://www.google.com/url?q=https%3A%2F%2Fcarnegieeurope.eu%2F2022%2F03%2F01%2Funpacking-ipcc-report-climate-change-and-way-forward%2F%24&sa=D&sntz=1&usg=AOvVaw1ci4TptCTVhggtvIhnPsbH>, YT <https://www.youtube.com/watch?v=m2GMO0qniAQ&ab_channel=CarnegieEurope>
+Unpacking the IPCC Report: Climate Change and the Way Forward, 1 March 2022, Carnegie Europe, WS <https://www.google.com/url?q=https%3A%2F%2Fcarnegieeurope.eu%2F2022%2F03%2F01%2Funpacking-ipcc-report-climate-change-and-way-forward%2F%24&sa=D&sntz=1&usg=AOvVaw1ci4TptCTVhggtvIhnPsbH>, [YT](https://www.youtube.com/watch?v=m2GMO0qniAQ&ab_channel=CarnegieEurope)
 
 US, <todo: find relevant media on risks and impacts etc >
 
@@ -289,9 +289,9 @@ IN,
 
 /Extreme Weather <casualties, insurance, capex/opex, mental health, geopolitical risk, >/
 
-Extreme Weather: What Role Does Global Warming Play?, 20 October 2016, the Earth101 lecture, Earth 101, YT <https://www.youtube.com/watch?v=QnzSHsi4pus&ab_channel=Earth101>
+Extreme Weather: What Role Does Global Warming Play?, 20 October 2016, the Earth101 lecture, Earth 101, [YT](https://www.youtube.com/watch?v=QnzSHsi4pus&ab_channel=Earth101)
 
-Extreme Climate Risks: What are the worst-case scenarios?, 15 December 2021, Cambridge Zero, YT <https://www.youtube.com/watch?v=dkDbCpn0_9I&ab_channel=CambridgeZero>
+Extreme Climate Risks: What are the worst-case scenarios?, 15 December 2021, Cambridge Zero, [YT](https://www.youtube.com/watch?v=dkDbCpn0_9I&ab_channel=CambridgeZero)
 
 /Health Systems <NHS, >/
 
@@ -317,7 +317,7 @@ IPCC 2021 Report: Hottest Decades Coming, Extreme Weather, and Tipping Points, 9
 
 Honest Government Ad | Visit Western Australia, 6 November 2022, thejuicemedia, [YT](https://www.youtube.com/watch?v=Key8y1yg2yQ&t=18s&ab_channel=thejuicemedia)
 
-Honest Government Ad | Carbon Credits & Offsets, 10 April 2022, thejuicemedia, [YT](https://www.youtube.com/watch?v=iCRDseUEEsg&ab_channel=thejuicemedia>
+Honest Government Ad | Carbon Credits & Offsets, 10 April 2022, thejuicemedia, [YT](https://www.youtube.com/watch?v=iCRDseUEEsg&ab_channel=thejuicemedia)
 
 Honest Government Ad | Carbon Capture & Storage, 2 September 2021, thejuicemedia, [YT](https://www.youtube.com/watch?v=MSZgoFyuHC8&ab_channel=thejuicemedia)
 
