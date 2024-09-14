@@ -378,15 +378,15 @@ Planned retreat.
 
 /*Core*/
 
-Advection, WP <https://en.wikipedia.org/wiki/Advection>
+Advection, [WP](https://en.wikipedia.org/wiki/Advection)
 
-Black Body, WP <https://en.wikipedia.org/wiki/Black_body>
+Black Body, [WP](https://en.wikipedia.org/wiki/Black_body)
 
-Emissivity, WP <https://en.wikipedia.org/wiki/Emissivity>
+Emissivity, [WP](https://en.wikipedia.org/wiki/Emissivity)
 
 Equilibrium Climate Sensitivity ECS, WP
 
-Solar Constant, WP <https://en.wikipedia.org/wiki/Solar_constant>
+Solar Constant, [WP](https://en.wikipedia.org/wiki/Solar_constant)
 
 /*Systems*/
 
@@ -398,7 +398,7 @@ Systems science, WP
 
 Celsius, WP
 
-Joule, WP <https://en.wikipedia.org/wiki/Joule>
+Joule, [WP](https://en.wikipedia.org/wiki/Joule)
 
 Kelvin, WP
 
@@ -416,7 +416,7 @@ Speed of light c, WP
 
 /*Physics*/
 
-Stephen-Boltzmann law, WP <https://en.wikipedia.org/wiki/Stefan%25E2%2580%2593Boltzmann_law>
+Stephen-Boltzmann law, [WP](https://en.wikipedia.org/wiki/Stefan%25E2%2580%2593Boltzmann_law)
 
 Plank radiation law, WP
 
@@ -426,25 +426,25 @@ Greenhouse gas GHG, WP
 
 /*Thermodynamics*/
 
-Energy E, WP <https://en.wikipedia.org/wiki/Energy>
+Energy E, [WP](https://en.wikipedia.org/wiki/Energy)
 
-Enthalpy H, WP <https://en.wikipedia.org/wiki/Enthalpy>
+Enthalpy H, [WP](https://en.wikipedia.org/wiki/Enthalpy)
 
-Entropy S, WP <https://en.wikipedia.org/wiki/Entropy>
+Entropy S, [WP](https://en.wikipedia.org/wiki/Entropy)
 
 Heat Q, (radiant energy) WP
 
 Temperature T, (thermal energy) WP
 
-Work W, WP <https://en.wikipedia.org/wiki/Work_%28thermodynamics%29>
+Work W, [WP](https://en.wikipedia.org/wiki/Work_%28thermodynamics%29)
 
 /*Models*/
 
-Climate model https://en.wikipedia.org/wiki/Climate_model
+Climate model [WP](https://en.wikipedia.org/wiki/Climate_model)
 
-Idealised greenhouse model, https://en.wikipedia.org/wiki/Idealized_greenhouse_model
+Idealised greenhouse model, [WP](https://en.wikipedia.org/wiki/Idealized_greenhouse_model)
 
-Energy Balance Model EBM, https://en.wikipedia.org/wiki/Energy%2Bbalance%2Bmodel
+Energy Balance Model EBM, [WP](https://en.wikipedia.org/wiki/Energy%2Bbalance%2Bmodel)
 
 Zero Dimensional EBM, 
 
@@ -460,11 +460,11 @@ GFDL CM, Princton,
 
 /*Mathematics*/
 
-Linearization, WP <https://en.wikipedia.org/wiki/Linearization>
+Linearization, [WP](https://en.wikipedia.org/wiki/Linearization)
 
 /*Economics*/
 
-Jevons paradox, WP <https://en.wikipedia.org/wiki/Jevons_paradox>
+Jevons paradox, [WP](https://en.wikipedia.org/wiki/Jevons_paradox)
 
 Moral hazard, WP
 
@@ -472,8 +472,8 @@ Negative externalities, WP
 
 /* Open Source */
 
-Azimuth Project WS https://johncarlosbaez.wordpress.com/about/ GH <https://github.com/azimuth-project>
+Azimuth Project [WS](https://johncarlosbaez.wordpress.com/about/) [GH](https://github.com/azimuth-project)
 
-Open-source tools for the modelling and management of climate change risks https://www.eiopa.europa.eu/tools-and-data/open-source-tools-modelling-and-management-climate-change-risks_en
+Open-source tools for the modelling and management of climate change risks  [WS](https://www.eiopa.europa.eu/tools-and-data/open-source-tools-modelling-and-management-climate-change-risks_en)
 
 /"But you can't make people listen. They have to come round in their own time, wondering what happened and why the world blew up around them. It can't last." - Ray Bradbury, Fahrenheit 451/
