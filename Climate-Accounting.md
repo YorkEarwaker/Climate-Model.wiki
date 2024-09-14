@@ -299,29 +299,29 @@ Extreme Climate Risks: What are the worst-case scenarios?, 15 December 2021, Cam
 
 /Legal Systems <freedom of thought, freethought, critical thinking, reason, rationality, falsification, duty of care, freedom from irrationality, freedom from arbitrary, //freedom from //ideology, >/
 
-Tropic of Chaos. An Interview, 21 May 2019, Christian Parenti, Earth 101, YT <https://www.youtube.com/watch?v=e6gq7UeU8N4&ab_channel=Earth101>
+Tropic of Chaos. An Interview, 21 May 2019, Christian Parenti, Earth 101, [YT](https://www.youtube.com/watch?v=e6gq7UeU8N4&ab_channel=Earth101)
 
 /Political Systems <Democracy, political stability, cosmopolitanism, chronopolitianism, >/
 
-Democracy, Time and Climate Change, 6 June 2019, Frederic Hanusch, Earth 101, YT <https://www.youtube.com/watch?v=dLm-K3D-YYs&ab_channel=Earth101>
+Democracy, Time and Climate Change, 6 June 2019, Frederic Hanusch, Earth 101, [YT](https://www.youtube.com/watch?v=dLm-K3D-YYs&ab_channel=Earth101)
 
 /*Policy <UN, IPCC, >*/
 
-UN Chief: 'The Common Agenda report is a wake-up call about the risks we face", 11 March 2022, United Nations, YT <https://www.youtube.com/watch?v=7SHvDtmI7AY&ab_channel=UnitedNations>
+UN Chief: 'The Common Agenda report is a wake-up call about the risks we face", 11 March 2022, United Nations, [YT](https://www.youtube.com/watch?v=7SHvDtmI7AY&ab_channel=UnitedNations)
 
-New IPCC Report On Climate Impacts, Adaptation, and Vulnerability, 28 February 2022, Jörn Birkmann, The Climate Pod, YT <https://www.youtube.com/watch?v=fErMRbM9c2c&ab_channel=TheClimatePod> <#IPCC #ClimateChange #AR6, IPCC's Prof. Jörn Birkmann, >
+New IPCC Report On Climate Impacts, Adaptation, and Vulnerability, 28 February 2022, Jörn Birkmann, The Climate Pod, [YT](https://www.youtube.com/watch?v=fErMRbM9c2c&ab_channel=TheClimatePod) <#IPCC #ClimateChange #AR6, IPCC's Prof. Jörn Birkmann, >
 
-IPCC 2021 Report: Hottest Decades Coming, Extreme Weather, and Tipping Points, 9 August 2021, Ed Hawkins, The Climate Pod, YT <https://www.youtube.com/watch?v=SL5r3XEL5PA&t=665s&ab_channel=TheClimatePod> <#ipccreport #climatechange2021 #ar6, >
+IPCC 2021 Report: Hottest Decades Coming, Extreme Weather, and Tipping Points, 9 August 2021, Ed Hawkins, The Climate Pod, [YT](https://www.youtube.com/watch?v=SL5r3XEL5PA&t=665s&ab_channel=TheClimatePod) <#ipccreport #climatechange2021 #ar6, >
 
 *Now or Tomorrow*
 
-Honest Government Ad | Visit Western Australia, 6 November 2022, thejuicemedia, YT <https://www.youtube.com/watch?v=Key8y1yg2yQ&t=18s&ab_channel=thejuicemedia>
+Honest Government Ad | Visit Western Australia, 6 November 2022, thejuicemedia, [YT](https://www.youtube.com/watch?v=Key8y1yg2yQ&t=18s&ab_channel=thejuicemedia)
 
-Honest Government Ad | Carbon Credits & Offsets, 10 April 2022, thejuicemedia, YT <https://www.youtube.com/watch?v=iCRDseUEEsg&ab_channel=thejuicemedia>
+Honest Government Ad | Carbon Credits & Offsets, 10 April 2022, thejuicemedia, [YT](https://www.youtube.com/watch?v=iCRDseUEEsg&ab_channel=thejuicemedia>
 
-Honest Government Ad | Carbon Capture & Storage, 2 September 2021, thejuicemedia, YT <https://www.youtube.com/watch?v=MSZgoFyuHC8&ab_channel=thejuicemedia>
+Honest Government Ad | Carbon Capture & Storage, 2 September 2021, thejuicemedia, [YT](https://www.youtube.com/watch?v=MSZgoFyuHC8&ab_channel=thejuicemedia)
 
-Honest Government Ad | Kyoto Carryover Credits, 12 December 2020, thejuicemedia, YT <https://www.youtube.com/watch?v=92t8np88fEI&ab_channel=thejuicemedia>
+Honest Government Ad | Kyoto Carryover Credits, 12 December 2020, thejuicemedia, [YT](https://www.youtube.com/watch?v=92t8np88fEI&ab_channel=thejuicemedia)
 
 *Terms*
 
