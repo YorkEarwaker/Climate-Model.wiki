@@ -486,37 +486,37 @@ Calcium Carbonate, WP <https://www.google.com/url?q=https%3A%2F%2Fen.wikipedia.o
 
 Chemical Reaction, WP <https://www.google.com/url?q=https%3A%2F%2Fen.wikipedia.org%2Fwiki%2FChemical_reaction&sa=D&sntz=1&usg=AOvVaw2RPXOQr4Pno2YRCo53vBa4>
 
-Henry's Law, WP <https://www.google.com/url?q=https%3A%2F%2Fen.wikipedia.org%2Fwiki%2FHenry%2527s_law&sa=D&sntz=1&usg=AOvVaw1fPkn09W45B-c_QdoeuSpd>
+Henry's Law, [WP](https://en.wikipedia.org/wiki/Henry%2527s_law)
 
-Hydrolysis, WP <https://www.google.com/url?q=https%3A%2F%2Fen.wikipedia.org%2Fwiki%2FHydrolysis&sa=D&sntz=1&usg=AOvVaw0SEq9fy22FFSQDKhiH6JJ8>
+Hydrolysis, [WP](https://Fen.wikipedia.org/wiki/Hydrolysis)
 
-Ocean Acidification, WP <https://www.google.com/url?q=https%3A%2F%2Fen.wikipedia.org%2Fwiki%2FOcean_acidification&sa=D&sntz=1&usg=AOvVaw1WP1zfTfb11Ja7PJ0saPQQ>
+Ocean Acidification, [WP](https://en.wikipedia.org/wiki/Ocean_acidification)
 
-Photodissociation (aka Photolysis), WP <https://www.google.com/url?q=https%3A%2F%2Fen.wikipedia.org%2Fwiki%2FPhotodissociation&sa=D&sntz=1&usg=AOvVaw3fQ3HNHmHTGqfl_5o8WdG0>
+Photodissociation (aka Photolysis), [WP](https://en.wikipedia.org/wiki/Photodissociation)
 
-Radical (Chemistry), WP <https://www.google.com/url?q=https%3A%2F%2Fen.wikipedia.org%2Fwiki%2FRadical_%28chemistry%29&sa=D&sntz=1&usg=AOvVaw3P2dQw2M5pViKfEn9tHX8G>
+Radical (Chemistry), [WP](https://en.wikipedia.org/wiki/Radical_%28chemistry%29)
 
-Seashell, WP <https://www.google.com/url?q=https%3A%2F%2Fen.wikipedia.org%2Fwiki%2FSeashell&sa=D&sntz=1&usg=AOvVaw0RkIcXxOTco4JySyrLRBcQ>
+Seashell, [WP](https://en.wikipedia.org/wiki/Seashell)
 
-Water Splitting, WP <https://www.google.com/url?q=https%3A%2F%2Fen.wikipedia.org%2Fwiki%2FWater_splitting&sa=D&sntz=1&usg=AOvVaw3Js-6DgV6Dl8lADDvPNzJS>
+Water Splitting, [WP](https://en.wikipedia.org/wiki/Water_splitting)
 
-/*Physics*/
+Physics
 
-Climate Sensitivity, WP <https://www.google.com/url?q=https%3A%2F%2Fen.wikipedia.org%2Fwiki%2FClimate_sensitivity&sa=D&sntz=1&usg=AOvVaw2SGJUCM76ka1V-lq6u5pBS>
+Climate Sensitivity, [WP](https://en.wikipedia.org/wiki/Climate_sensitivity)
 
-Heat Capacity, WP <https://www.google.com/url?q=https%3A%2F%2Fen.wikipedia.org%2Fwiki%2FHeat_capacity&sa=D&sntz=1&usg=AOvVaw2IIDJDqWQVAZQHAfb4f_qE>
+Heat Capacity, [WP](https://en.wikipedia.org/wiki/Heat_capacity)
 
-Ideal Gas Law, WP <https://www.google.com/url?q=https%3A%2F%2Fen.wikipedia.org%2Fwiki%2FIdeal_gas_law&sa=D&sntz=1&usg=AOvVaw1e5_c6Cj_o6UcXGQftG2Ud>
+Ideal Gas Law, [WP](https://en.wikipedia.org/wiki/Ideal_gas_law)
 
-Specific Heat Capacity, WP <https://www.google.com/url?q=https%3A%2F%2Fen.wikipedia.org%2Fwiki%2FSpecific_heat_capacity&sa=D&sntz=1&usg=AOvVaw1CrfSA4J6UR1Gu0hkX6Ywd>
+Specific Heat Capacity, [WP](https://en.wikipedia.org/wiki/Specific_heat_capacity)
 
 Thermal Energy, WP
 
-Transient climate response to cumulative carbon emissions TCRE, WP <https://www.google.com/url?q=https%3A%2F%2Fen.wikipedia.org%2Fwiki%2FTransient_climate_response_to_cumulative_carbon_emissions&sa=D&sntz=1&usg=AOvVaw2nmoPQ3376q5Zy0ob_MgNK>
+Transient climate response to cumulative carbon emissions TCRE, [WS](https://en.wikipedia.org/wiki/Transient_climate_response_to_cumulative_carbon_emissions)
 
-/*Earths Orbit*/
+Earths Orbit
 
-/*Science*/
+Science
 
 Methodological Reductionism, WP
 
@@ -524,12 +524,12 @@ Scientific Method, WP
 
 Systems Science, WP
 
-/*Philosophy*/
+Philosophy
 
-Naturalism, SEP <https://www.google.com/url?q=https%3A%2F%2Fplato.stanford.edu%2Fentries%2Fnaturalism%2F&sa=D&sntz=1&usg=AOvVaw3B56buz1jQejYMsbq88Slh>, WP <https://www.google.com/url?q=https%3A%2F%2Fen.wikipedia.org%2Fwiki%2FNaturalism_%28philosophy%29&sa=D&sntz=1&usg=AOvVaw3I6qFzUeW0LCnFyyC6gKm4>
+Naturalism, SEP [WS](https://plato.stanford.edu/entries/Fnaturalism/), [WP](https://en.wikipedia.org/wiki/Naturalism_%28philosophy%29)
 
-Physicalism, SEP <https://www.google.com/url?q=https%3A%2F%2Fplato.stanford.edu%2Fentries%2Fphysicalism%2F&sa=D&sntz=1&usg=AOvVaw3qGaqT4dPsu5nbqpHHynF2>, WP
+Physicalism, SEP [WS](https://plato.stanford.edu/entries/physicalism/), WP
 
-Reductionism in Biology, SEP <https://www.google.com/url?q=https%3A%2F%2Fplato.stanford.edu%2Fentries%2Freduction-biology%2F&sa=D&sntz=1&usg=AOvVaw3XM527MTRJQU-QIoM2OrA3>, WP
+Reductionism in Biology, SEP [WS](https://plato.stanford.edu/entries/reduction-biology/), WP
 
 /"But you can't make people listen. They have to come round in their own time, wondering what happened and why the world blew up around them. It can't last." - Ray Bradbury, Fahrenheit 451/
