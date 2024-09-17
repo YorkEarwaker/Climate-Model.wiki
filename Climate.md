@@ -1,16 +1,17 @@
-  Climate
+# Climate
 
-*...−−−... ...−−−... ...−−−...*
+...−−−... ...−−−... ...−−−...
 
-*− . .  .       . − − .  .  . . .  . . **.** − −       . − − .  .  . . .  **. . . − −**       . − − .  .  . . .  **. . . − −*
+− . .  .       . − − .  .  . . .  . . . − −       . − − .  .  . . .  . . . − −      . − − .  .  . . .  . . . − −
 
-*. .  − − −  − − −      .  . −   . − .  −  . . . .       . − − .  . . .  − .       . . .  − − −  . − . .       **−  . **. . .  **.** − **.  .  .*
+. .  − − −  − − −      .  . −   . − .  −  . . . .       . − − .  . . .  − .       . . .  − − −  . − . .       −  . . . .  . − .  .  .
 
-*− − −  − .       . . − .  . .  . − .  .       **. . − .  . − . .  − − −  − − −**  **−** **. .  . .**  **−** **.  − − .     **  − . − .  . − . .  . .  − −  . −  −  .       .  − −  .  . − .  − − .  .  − .  − . − .  − . − −*
+− − −  − .       . . − .  . .  . − .  .       . . − .  . − . .  − − −  − − −  − . .  . .  − .  − − .       − . − .  . − . .  . .  − −  . −  −  .       .  − −  .  . − .  − − .  .  − .  − . − .  − . − −
 
-*.−.−.       − . −*
+.−.−.       − . −
+< todo: ensure code is coherent. >
 
-*What is climate?*
+What is climate?
 
 The system context and conditions that produce weather and other related geological systemic events. The historical system context and conditions and the projected future system context and conditions. The historical weather record and the projected future weather record. 
 
@@ -54,75 +55,75 @@ Saturation limits. In regard to anthropogenic greenhouse gas generation there is
 
 Plate tectonics. Lithosphere changes. Plasticity and the disappearing cryosphere. Lubrication of plates due to changes in the hydrosphere. Gravity and the movement of ocean water mass due to thermal expansion and ocean current changes. Gravity and the increase in ocean water mass. Ground water extraction. Drilling; Fracking, Geothermal, 
 
-*Thought Leaders*
+Thought Leaders
 
-Arvid Högbom, WP <https://en.wikipedia.org/wiki/Arvid_H%C3%B6gbom>
+Arvid Högbom, [WP](https://en.wikipedia.org/wiki/Arvid_H%C3%B6gbom)
 
-David Battisti, WP <https://en.wikipedia.org/wiki/David_Battisti>
+David Battisti, [WP](https://en.wikipedia.org/wiki/David_Battisti)
 
 David Keeling, WP
 
 Eunice Foote, WP
 
-Guy Stewart Callendar, WP <https://en.wikipedia.org/wiki/Guy_Stewart_Callendar>
+Guy Stewart Callendar, [WP](https://en.wikipedia.org/wiki/Guy_Stewart_Callendar)
 
-Iain Stewart, WP <https://en.wikipedia.org/wiki/Iain_Stewart_%28geologist%29>
+Iain Stewart, [WP](https://en.wikipedia.org/wiki/Iain_Stewart_%28geologist%29)
 
 Kevin Anderson, WP
 
-James Croll, WP <https://en.wikipedia.org/wiki/James_Croll>
+James Croll, [WP](https://en.wikipedia.org/wiki/James_Croll)
 
 James Hansen, WP
 
-Jan Ingenhousz, WP <https://en.wikipedia.org/wiki/Jan_Ingenhousz>
+Jan Ingenhousz, [WP](https://en.wikipedia.org/wiki/Jan_Ingenhousz)
 
 Jared Diamond, WP
 
-John Tyndall, WP <https://en.wikipedia.org/wiki/John_Tyndall>
+John Tyndall, [WP](https://en.wikipedia.org/wiki/John_Tyndall)
 
-Joseph Fourier, WP <https://en.wikipedia.org/wiki/Joseph_Fourier>
+Joseph Fourier, [WP](https://en.wikipedia.org/wiki/Joseph_Fourier)
 
-Jule Charney, WP <https://en.wikipedia.org/wiki/Jule_Gregory_Charney>
+Jule Charney, [WP](https://en.wikipedia.org/wiki/Jule_Gregory_Charney)
 
 Michael Mann, WP
 
-Milutin Milanković, WP <https://en.wikipedia.org/wiki/Milutin_Milankovi%C4%87>
+Milutin Milanković, [WP](https://en.wikipedia.org/wiki/Milutin_Milankovi%C4%87)
 
 Roger Revelle, WP
 
-Svante Arrhenius, WP <https://www.youtube.com/watch?v=06ZkcOqT76M>
+Svante Arrhenius, [WP](https://www.youtube.com/watch?v=06ZkcOqT76M)
 
 *Organisations*
 
-Climate Econometrics, WS <https://www.climateeconometrics.org/>
+Climate Econometrics, [WP](https://www.climateeconometrics.org/)
 
 Global Commission on Adaptation (GCA)
 
 EU Finance, WS
 
-UNEP FI, WS <https://www.unepfi.org/news/themes/climate-change/unep-fi-launches-paper-on-adaptation-finance-for-the-global-commission-on-adaptation/>
+UNEP FI, [WS](https://www.unepfi.org/news/themes/climate-change/unep-fi-launches-paper-on-adaptation-finance-for-the-global-commission-on-adaptation/)
 
-*Standards*
+Standards
 
-Open Footprint, Open Group, WS <https://www.opengroup.org/openfootprint-forum> <global warming footprint data management. storing, defining, and accessing Green House Gasses (GHG) scope data, >
+Open Footprint, Open Group, [WS](https://www.opengroup.org/openfootprint-forum) <global warming footprint data management. storing, defining, and accessing Green House Gasses (GHG) scope data, >
 
 Emissions Transparency Data, PIDX, WS
 
-*Books*
+Books
 
-/Geology/
+Geology
 
-Climate and Time in their Geological Relations, A Theory of Secular Changes of the Earth's Climate, 1875, James Croll, IA <https://archive.org/details/climateandtimei00crolgoog/page/>
+Climate and Time in their Geological Relations, A Theory of Secular Changes of the Earth's Climate, 1875, James Croll, [IA](https://archive.org/details/climateandtimei00crolgoog/page/)
 
 The Physics of Glaciers, 12 June 2010, Kurt Cuffey (Author), Academic Press; 4 edition (12 Jun. 2010), ISBN-10: 0123694612, ISBN-13: 978-0123694614
 
-/Anthropogenic/
+Anthropogenic
 
-Shock Waves : Managing the Impacts of Climate Change on Poverty, 2016, Hallegatte, Stephane; Bangalore, Mook; Bonzanigo, Laura; Fay, Marianne; Kane, Tamaro; Narloch, Ulf; Rozenberg, Julie; Treguer, David; Vogt-Schilb, Adrien. Climate Change and Development;. Washington, DC: World Bank. © World Bank. https://openknowledge.worldbank.org/handle/10986/22787 License: CC BY 3.0 IGO, WS <https://openknowledge.worldbank.org/handle/10986/22787>
+Shock Waves : Managing the Impacts of Climate Change on Poverty, 2016, Hallegatte, Stephane; Bangalore, Mook; Bonzanigo, Laura; Fay, Marianne; Kane, Tamaro; Narloch, Ulf; Rozenberg, Julie; Treguer, David; Vogt-Schilb, Adrien. Climate Change and Development;. Washington, DC: World Bank. © World Bank. https://openknowledge.worldbank.org/handle/10986/22787 License: CC BY 3.0 IGO, [WS](https://openknowledge.worldbank.org/handle/10986/22787)
 
-*Papers*
+Papers
 
-Global Fossil Fuel Subsidies Remain Large: An Update Based on Country-Level Estimates,  2 May 2019, David Coady, Ian Parry, Nghia-Piotr Le, Baoping Shang, IMF, WS <https://www.imf.org/en/Publications/WP/Issues/2019/05/02/Global-Fossil-Fuel-Subsidies-Remain-Large-An-Update-Based-on-Country-Level-Estimates-46509>
+Global Fossil Fuel Subsidies Remain Large: An Update Based on Country-Level Estimates,  2 May 2019, David Coady, Ian Parry, Nghia-Piotr Le, Baoping Shang, IMF, [WS](https://www.imf.org/en/Publications/WP/Issues/2019/05/02/Global-Fossil-Fuel-Subsidies-Remain-Large-An-Update-Based-on-Country-Level-Estimates-46509)
 
 The match between climate services demands and Earth System Models, December 2018, Bartvan den Hurk, Chris Hewitt, Daniela Jacob, Janette Bessembinder, Francisco Doblas-Reyesd, Ralf Döscher, Elsevier, Climate Services, Volume 12, December 2018, Pages 59-63, https://doi.org/10.1016/j.cliser.2018.11.002, WS <https://www.google.com/url?q=https%3A%2F%2Fwww.sciencedirect.com%2Fscience%2Farticle%2Fpii%2FS2405880718300116%3Fvia%253Dihub&sa=D&sntz=1&usg=AOvVaw2rGRKTeonHPMfiCOAZ797K>
 
@@ -136,9 +137,9 @@ The role of phytoplankton photosynthesis in global biogeochemical cycles, March 
 
 Carbon dioxide in water and seawater: the solubility of a non-ideal gas, November 1979, R.F.Weiss, Marine Chemistry, Volume 2, Issue 3, November 1974, Pages 203-215, WS <https://www.google.com/url?q=https%3A%2F%2Fdoi.org%2F10.1016%2F0304-4203%2874%2990015-2&sa=D&sntz=1&usg=AOvVaw0xcSNN8XOAF4Km1YZPmjuu>
 
-*News Papers*
+News Papers
 
-/*Global Warming / Climate Change*/
+Global Warming / Climate Change
 
 Ocean-Atmosphere CO2 Exchange, NASA, WS <https://www.google.com/url?q=https%3A%2F%2Fsos.noaa.gov%2Fdatasets%2Focean-atmosphere-co2-exchange%2F&sa=D&sntz=1&usg=AOvVaw3Aia_VxqbHed3qe5rWBRh_>
 
@@ -150,7 +151,7 @@ Photoelectric Effect: Explanation & Applications, 24 April  2017, Elizabeth Howe
 
 Scientific Consensus on Climate Change as a Gateway Belief, 3 March 2015, Yale Programme on Climate Change Communication, WS <https://www.google.com/url?q=https%3A%2F%2Fclimatecommunication.yale.edu%2Fpublications%2Fscientific-consensus-on-climate-change-as-a-gateway-belief%2F&sa=D&sntz=1&usg=AOvVaw2-MjWv8nyi7AmkAzESQt97>
 
-*Lectures*
+Lectures
 
 Dissolved Oxygen and Carbon Dioxide, 2012-2013, Pat Shapley, Science Inquiry Activities, PDF <http://www.google.com/url?q=http%3A%2F%2Fbutane.chem.uiuc.edu%2Fpshapley%2FGenChem1%2FL23%2Fweb-L23.pdf&sa=D&sntz=1&usg=AOvVaw3AwHIccnMSAl57HZaXLgYt>
 
@@ -158,47 +159,47 @@ Photosynthesis, , Biology 101 Computer Laboratory, Washington University in St L
 
 Energy of Photons in Photosynthesis, 4 February 2014, AK Lectures, YT <http://www.google.com/url?q=http%3A%2F%2Fwww.aklectures.com%2Flecture%2Fenergy-of-photons-in-photosynthesis&sa=D&sntz=1&usg=AOvVaw1QugkvgSiGnX4QWDVesIPh>
 
-*Learning*
+Learning
 
-/Reliable Sources/
+Reliable Sources
 
 Climate Data Primer, NOAA Climate, WS <https://www.google.com/url?q=https%3A%2F%2Fwww.climate.gov%2Fmaps-data%2Fprimer%2Fclimate-data-primer&sa=D&sntz=1&usg=AOvVaw0H0gpC7Ug1ajiroSJPuEOW>
 
-/Journalism/
+Journalism
 
 Hurricanes and Climate Change, 28 August 2019, SciLine, American Association for the Advancement of Science (AAAS), Climate Communication, WS <https://www.google.com/url?q=https%3A%2F%2Fwww.sciline.org%2Fquick-facts%2Fhurricanes&sa=D&sntz=1&usg=AOvVaw0APCI0Ktz0STBRWoQc_Dnj>
 
-/MOOCs/
+MOOCs
 
 Climate Change: The Science and Global Impact, Michael Mann, edX, WS <https://www.google.com/url?q=https%3A%2F%2Fwww.edx.org%2Fcourse%2Fclimate-change-the-science-and-global-impact&sa=D&sntz=1&usg=AOvVaw3PAJ7jD8ad-fEVwql4VSnN>
 
 From Climate Science to Action, World Bank, Plymouth University, Corsera, WS <https://www.google.com/url?q=https%3A%2F%2Fwww.coursera.org%2Flearn%2Fclimate-science&sa=D&sntz=1&usg=AOvVaw3NCgN1To0aTHmanzaXz9pR>
 
-*Recordings*
+Recordings
 
-/*Lectures*/
+Lectures
 
 How People Can Save The Earth for Humans, 14 January 1989, Isaac Asimov, Keynote Address, The Humanist Institute, First Annual Meeting, New York Society For Ethical Culture, 8 July 2011 (published online), UBcome you, YT <https://www.youtube.com/watch?v=UQfYKbKdlBM&ab_channel=UBcomeyou>
 
-/*Global Warming / Climate Change*/
+Global Warming / Climate Change
 
 Hot Planet, 2009, Iain Stewart, BBC, 
 
 The Role of the Oceans in Climate, 14 April 2011, Kevin Trenberth, Simon Fraser University, YT <https://www.youtube.com/watch?v=SQOIHdlZngk>
 
-135 Years of Global Ocean Warming - Perspectives on Ocean Science, 6 September 2012, Dean Roemmich, University of California Television (UCTV), YT <https://www.youtube.com/watch?v=aIayxdrX17g>
+135 Years of Global Ocean Warming - Perspectives on Ocean Science, 6 September 2012, Dean Roemmich, University of California Television (UCTV), [YT](https://www.youtube.com/watch?v=aIayxdrX17g)
 
-Anthropocene: The closing doors of climate targets, 6 December 2013, Thomas Stocker, The Grantham Institute for Climate Change Annual Lecture 2013, University of Bern, Switzerland and Co-chair of IPCC WG, Imperial College London, YT <https://www.youtube.com/watch?v=Vn3_hviRfdU>
+Anthropocene: The closing doors of climate targets, 6 December 2013, Thomas Stocker, The Grantham Institute for Climate Change Annual Lecture 2013, University of Bern, Switzerland and Co-chair of IPCC WG, Imperial College London, [YT](https://www.youtube.com/watch?v=Vn3_hviRfdU)
 
-What We KNOW About Climate Change, 11 Apr 2014, Kerry Emanuel, MIT Club of Northern California, YT <https://www.youtube.com/watch?v=7so8GRCWA1k>
+What We KNOW About Climate Change, 11 Apr 2014, Kerry Emanuel, MIT Club of Northern California, [YT](https://www.youtube.com/watch?v=7so8GRCWA1k)
 
-Climate Change and Global Food Security, 3 February 2016, David Battisti, Arizona Public Media, YT <https://www.youtube.com/watch?v=06ZkcOqT76M>
+Climate Change and Global Food Security, 3 February 2016, David Battisti, Arizona Public Media, [YT](https://www.youtube.com/watch?v=06ZkcOqT76M)
 
-Contemporary Climate Change as Seen Through Measurements, 17 March 2016, Ralph Cicerone, University of California Television (UCTV), YT <https://www.youtube.com/watch?v=Ujf6EIGRUdw>
+Contemporary Climate Change as Seen Through Measurements, 17 March 2016, Ralph Cicerone, University of California Television (UCTV), [YT](https://www.youtube.com/watch?v=Ujf6EIGRUdw)
 
-From Sea to Changing Sea | The Role of Oceans in Climate, 22 November 2016, Radcliffe Institute, Harvard University, YT <https://www.youtube.com/watch?v=DBUWhSHe7OE>
+From Sea to Changing Sea | The Role of Oceans in Climate, 22 November 2016, Radcliffe Institute, Harvard University, [YT](https://www.youtube.com/watch?v=DBUWhSHe7OE)
 
-Climate Change and Post-Truth Politics,  25 January 2017, John Krebs, Bren School of Environmental Science & Management, University of California Television (UCTV), YT <https://www.youtube.com/watch?v=Tiq_XcsikYE>
+Climate Change and Post-Truth Politics,  25 January 2017, John Krebs, Bren School of Environmental Science & Management, University of California Television (UCTV), [YT](https://www.youtube.com/watch?v=Tiq_XcsikYE)
 
 Richter scale, 2011?, Sal Khan, Khan Academy, WS <https://www.google.com/url?q=https%3A%2F%2Fwww.khanacademy.org%2Fmath%2Falgebra-home%2Falg-exp-and-log%2Falg-logarithmic-scale%2Fv%2Frichter-scale&sa=D&sntz=1&usg=AOvVaw0QTocE-mJek-Hu-CM-LCLB>
 
@@ -246,37 +247,37 @@ Windows 2 Universe, WS <https://www.google.com/url?q=https%3A%2F%2Fwww.windows2u
 
 3-Oceans, WS <https://www.google.com/url?q=https%3A%2F%2Fwww.3-oceans.ch%2F&sa=D&sntz=1&usg=AOvVaw1_On4hsEBweeFUWEait5i6>
 
-/Radar/
+Radar
 
 Brian McNoldy, Univ. of Miami, Rosenstiel School, GIF loops, WS <http://www.google.com/url?q=http%3A%2F%2Fbmcnoldy.rsmas.miami.edu%2Ftropics%2Fradar%2F&sa=D&sntz=1&usg=AOvVaw2dsxG-rdIYYdkw7OyCTIUz>
 
 Smartmet Bahamas Weather, Radar Composite, WS <http://www.google.com/url?q=http%3A%2F%2Fsmartmet.bahamasweather.org.bs%2Fradarcomposite%2F&sa=D&sntz=1&usg=AOvVaw3Lt02bcL9LEGlJWv2qLKgL>
 
-*Journals*
+Journals
 
 Centre for Ecology & Hydrology Paper Alerts, TW <https://www.google.com/url?q=https%3A%2F%2Ftwitter.com%2FCEHPaperAlerts&sa=D&sntz=1&usg=AOvVaw1RVwtM5uXTL3VLNcPZIC7V>
 
 Nature Climate, TW <https://www.google.com/url?q=https%3A%2F%2Ftwitter.com%2FNatureClimate&sa=D&sntz=1&usg=AOvVaw21d_UB7gw13xrn6B8KefH9>
 
-*Agriculture*
+Agriculture
 
 GEO Global Agricultural Monitoring GEOGLAM, TW <https://www.google.com/url?q=https%3A%2F%2Ftwitter.com%2FG20_GEOGLAM&sa=D&sntz=1&usg=AOvVaw1-E5EbZuOyGWXwe9hO7dE8>, WS
 
 NASA Harvest, TW <https://www.google.com/url?q=https%3A%2F%2Ftwitter.com%2FNASAHarvest&sa=D&sntz=1&usg=AOvVaw0YPrbyLiRSQd2mEb4auBRc>, WS
 
-*Data*
+Data
 
-/*Information Retrieval*/
+Information Retrieval
 
 #txwx #wxtwitter 
 
-*Atmospheric Gas Measurement*
+Atmospheric Gas Measurement
 
-/*Carbon*/
+Carbon
 
 Keeling Curve, Scripps, TW <https://www.google.com/url?q=https%3A%2F%2Ftwitter.com%2FKeeling_curve&sa=D&sntz=1&usg=AOvVaw1wD6--9XpjFVMGQsDNyKW2>, WS <https://www.google.com/url?q=https%3A%2F%2Fscripps.ucsd.edu%2Fprograms%2Fkeelingcurve%2F&sa=D&sntz=1&usg=AOvVaw0PCIb4ilQjeDc8DZrbbGsm>
 
-/*Carbon Clocks*/
+Carbon Clocks
 
 Bloomberg Carbon Clock, WS <https://www.google.com/url?q=https%3A%2F%2Fwww.bloomberg.com%2Fgraphics%2Fcarbon-clock%2F&sa=D&sntz=1&usg=AOvVaw2YCyUz5lEvj2JGJo9oOT8g>
 
@@ -284,27 +285,27 @@ REMAINING CARBON BUDGET, MCC, WS <https://www.google.com/url?q=https%3A%2F%2Fwww
 
 Trillionthton, WS <http://www.google.com/url?q=http%3A%2F%2Ftrillionthtonne.org%2F&sa=D&sntz=1&usg=AOvVaw3kKtMNu9S_-YQr1jQJbKN9>
 
-/*Carbon Monoxide, CFC-<n>, Chloroform, Dichloromethane, Halon-<n>, HCFC-<n>, HFC-<n>, Hydrogen, Methane, ...*/
+Carbon Monoxide, CFC-<n>, Chloroform, Dichloromethane, Halon-<n>, HCFC-<n>, HFC-<n>, Hydrogen, Methane, ...
 
 Advanced Global Atmospheric Gases Experiment AGAGE, MIT, WS <http://www.google.com/url?q=http%3A%2F%2Fagage.mit.edu%2F&sa=D&sntz=1&usg=AOvVaw3sWMgkqpae6oz6h0wpLpjL>
 
-/*Heat*/
+Heat
 
 Four Hiroshimas per Second, WS <http://www.google.com/url?q=http%3A%2F%2F4hiroshimas.com%2F&sa=D&sntz=1&usg=AOvVaw2NUQhPmxCl602QBh4yIWRp>
 
-*Atmospheric Management*
+Atmospheric Management
 
-/EU/
+EU
 
 Atmosphere, Copernicus, WS <https://www.google.com/url?q=https%3A%2F%2Fatmosphere.copernicus.eu%2F&sa=D&sntz=1&usg=AOvVaw0QmhsjSiasNOsV9NbldSSE>
 
-/UK/
+UK
 
 Institute for Climate and Atmospheric Science, TW <https://www.google.com/url?q=https%3A%2F%2Ftwitter.com%2FICASLeeds&sa=D&sntz=1&usg=AOvVaw12KydolUqH00t85yUI45iW>, WS
 
 National Centre for Atmospherice Science NCAS, TW <https://www.google.com/url?q=https%3A%2F%2Ftwitter.com%2FAtmosScience&sa=D&sntz=1&usg=AOvVaw1EQVNfwMo48Pn6Df7acRmv>, WS <https://www.google.com/url?q=https%3A%2F%2Fwww.ncas.ac.uk%2Fen%2F&sa=D&sntz=1&usg=AOvVaw1SfxUFGnZR9MV4yf4ZedWx>
 
-/US/
+US
 
 NOAA Satellites TW <https://www.google.com/url?q=https%3A%2F%2Ftwitter.com%2FNOAASatellites&sa=D&sntz=1&usg=AOvVaw1TCLc5x_Gg5EerC8jN-6iL>, PA TW <https://www.google.com/url?q=https%3A%2F%2Ftwitter.com%2FNOAASatellitePA&sa=D&sntz=1&usg=AOvVaw21sQEVTYxqs-e9JlyEWmjD>, WS <https://www.google.com/url?q=https%3A%2F%2Fwww.nesdis.noaa.gov%2F&sa=D&sntz=1&usg=AOvVaw0pqfCKegA824uec9veTjAa>
 
