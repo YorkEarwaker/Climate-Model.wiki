@@ -1,8 +1,8 @@
-Climate Accounting
+# Climate Accounting
 
-/'We cannot solve our problems with the same thinking we used when we created them.' - Albert Einstein/
+'We cannot solve our problems with the same thinking we used when we created them.' - Albert Einstein
 
-*What is climate accounting?*
+# What is climate accounting?
 
 Why it is necessary to maintain within safe operating limits of spaceship Earth. Survival of individuals and the species and bio diversity. Avoid a mass extinction which is, already underway and is, likely to include humanity.
 
@@ -26,9 +26,9 @@ Disaster scenario planning.
 
 Emergency Management and Repair.
 
-*Organisations*
+# Organisations
 
-/*Core*/
+Core
 
 United Nations
 
@@ -36,7 +36,7 @@ UNDP, WS <https://www.undp.org/>
 
 World Weather Research Programme, WS <WWRP, >
 
-/*Anthropocene*/
+Anthropocene
 
 Anthropocene Working Group
 
@@ -46,13 +46,13 @@ International Commission on Stratigraphy
 
 International Union of Geological Sciences
 
-/*Third Party*/
+Third Party
 
 Global Challenges Foundation, WS <https://globalchallenges.org/> <gcf, >
 
-/*Earth Systems Science*/
+Earth Systems Science
 
-/Climate/Meteorology/
+Climate/Meteorology
 
 Bureau of Meteorology, WS <http://www.bom.gov.au/>, WP, YT <https://www.youtube.com/Bureau%20of%20Meteorology>
 
@@ -64,7 +64,7 @@ World Meteorological Organisation, WS <https://public.wmo.int/en>, WP, YT
 
 ...
 
-*Thought Leaders*
+# Thought Leaders
 
 /*Economics (Global Commons)*/
 
