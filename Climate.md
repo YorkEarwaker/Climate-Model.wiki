@@ -11,7 +11,7 @@
 .−.−.       − . −
 < todo: ensure code is coherent. >
 
-What is climate?
+# What is climate?
 
 The system context and conditions that produce weather and other related geological systemic events. The historical system context and conditions and the projected future system context and conditions. The historical weather record and the projected future weather record. 
 
@@ -55,7 +55,7 @@ Saturation limits. In regard to anthropogenic greenhouse gas generation there is
 
 Plate tectonics. Lithosphere changes. Plasticity and the disappearing cryosphere. Lubrication of plates due to changes in the hydrosphere. Gravity and the movement of ocean water mass due to thermal expansion and ocean current changes. Gravity and the increase in ocean water mass. Ground water extraction. Drilling; Fracking, Geothermal, 
 
-Thought Leaders
+# Thought Leaders
 
 Arvid Högbom, [WP](https://en.wikipedia.org/wiki/Arvid_H%C3%B6gbom)
 
@@ -93,7 +93,7 @@ Roger Revelle, WP
 
 Svante Arrhenius, [WP](https://www.youtube.com/watch?v=06ZkcOqT76M)
 
-*Organisations*
+# Organisations
 
 Climate Econometrics, [WP](https://www.climateeconometrics.org/)
 
@@ -103,13 +103,13 @@ EU Finance, WS
 
 UNEP FI, [WS](https://www.unepfi.org/news/themes/climate-change/unep-fi-launches-paper-on-adaptation-finance-for-the-global-commission-on-adaptation/)
 
-Standards
+# Standards
 
 Open Footprint, Open Group, [WS](https://www.opengroup.org/openfootprint-forum) <global warming footprint data management. storing, defining, and accessing Green House Gasses (GHG) scope data, >
 
 Emissions Transparency Data, PIDX, WS
 
-Books
+# Books
 
 Geology
 
@@ -121,7 +121,7 @@ Anthropogenic
 
 Shock Waves : Managing the Impacts of Climate Change on Poverty, 2016, Hallegatte, Stephane; Bangalore, Mook; Bonzanigo, Laura; Fay, Marianne; Kane, Tamaro; Narloch, Ulf; Rozenberg, Julie; Treguer, David; Vogt-Schilb, Adrien. Climate Change and Development;. Washington, DC: World Bank. © World Bank. https://openknowledge.worldbank.org/handle/10986/22787 License: CC BY 3.0 IGO, [WS](https://openknowledge.worldbank.org/handle/10986/22787)
 
-Papers
+# Papers
 
 Global Fossil Fuel Subsidies Remain Large: An Update Based on Country-Level Estimates,  2 May 2019, David Coady, Ian Parry, Nghia-Piotr Le, Baoping Shang, IMF, [WS](https://www.imf.org/en/Publications/WP/Issues/2019/05/02/Global-Fossil-Fuel-Subsidies-Remain-Large-An-Update-Based-on-Country-Level-Estimates-46509)
 
@@ -137,7 +137,7 @@ The role of phytoplankton photosynthesis in global biogeochemical cycles, March 
 
 Carbon dioxide in water and seawater: the solubility of a non-ideal gas, November 1979, R.F.Weiss, Marine Chemistry, Volume 2, Issue 3, November 1974, Pages 203-215, WS <https://www.google.com/url?q=https%3A%2F%2Fdoi.org%2F10.1016%2F0304-4203%2874%2990015-2&sa=D&sntz=1&usg=AOvVaw0xcSNN8XOAF4Km1YZPmjuu>
 
-News Papers
+# News Papers
 
 Global Warming / Climate Change
 
@@ -151,7 +151,7 @@ Photoelectric Effect: Explanation & Applications, 24 April  2017, Elizabeth Howe
 
 Scientific Consensus on Climate Change as a Gateway Belief, 3 March 2015, Yale Programme on Climate Change Communication, WS <https://www.google.com/url?q=https%3A%2F%2Fclimatecommunication.yale.edu%2Fpublications%2Fscientific-consensus-on-climate-change-as-a-gateway-belief%2F&sa=D&sntz=1&usg=AOvVaw2-MjWv8nyi7AmkAzESQt97>
 
-Lectures
+# Lectures
 
 Dissolved Oxygen and Carbon Dioxide, 2012-2013, Pat Shapley, Science Inquiry Activities, PDF <http://www.google.com/url?q=http%3A%2F%2Fbutane.chem.uiuc.edu%2Fpshapley%2FGenChem1%2FL23%2Fweb-L23.pdf&sa=D&sntz=1&usg=AOvVaw3AwHIccnMSAl57HZaXLgYt>
 
@@ -159,7 +159,7 @@ Photosynthesis, , Biology 101 Computer Laboratory, Washington University in St L
 
 Energy of Photons in Photosynthesis, 4 February 2014, AK Lectures, YT <http://www.google.com/url?q=http%3A%2F%2Fwww.aklectures.com%2Flecture%2Fenergy-of-photons-in-photosynthesis&sa=D&sntz=1&usg=AOvVaw1QugkvgSiGnX4QWDVesIPh>
 
-Learning
+# Learning
 
 Reliable Sources
 
@@ -175,17 +175,17 @@ Climate Change: The Science and Global Impact, Michael Mann, edX, WS <https://ww
 
 From Climate Science to Action, World Bank, Plymouth University, Corsera, WS <https://www.google.com/url?q=https%3A%2F%2Fwww.coursera.org%2Flearn%2Fclimate-science&sa=D&sntz=1&usg=AOvVaw3NCgN1To0aTHmanzaXz9pR>
 
-Recordings
+# Recordings
 
 Lectures
 
-How People Can Save The Earth for Humans, 14 January 1989, Isaac Asimov, Keynote Address, The Humanist Institute, First Annual Meeting, New York Society For Ethical Culture, 8 July 2011 (published online), UBcome you, YT <https://www.youtube.com/watch?v=UQfYKbKdlBM&ab_channel=UBcomeyou>
+How People Can Save The Earth for Humans, 14 January 1989, Isaac Asimov, Keynote Address, The Humanist Institute, First Annual Meeting, New York Society For Ethical Culture, 8 July 2011 (published online), UBcome you, [YT](https://www.youtube.com/watch?v=UQfYKbKdlBM&ab_channel=UBcomeyou)
 
 Global Warming / Climate Change
 
 Hot Planet, 2009, Iain Stewart, BBC, 
 
-The Role of the Oceans in Climate, 14 April 2011, Kevin Trenberth, Simon Fraser University, YT <https://www.youtube.com/watch?v=SQOIHdlZngk>
+The Role of the Oceans in Climate, 14 April 2011, Kevin Trenberth, Simon Fraser University, [YT](https://www.youtube.com/watch?v=SQOIHdlZngk)
 
 135 Years of Global Ocean Warming - Perspectives on Ocean Science, 6 September 2012, Dean Roemmich, University of California Television (UCTV), [YT](https://www.youtube.com/watch?v=aIayxdrX17g)
 
@@ -203,7 +203,7 @@ Climate Change and Post-Truth Politics,  25 January 2017, John Krebs, Bren Schoo
 
 Richter scale, 2011?, Sal Khan, Khan Academy, WS <https://www.google.com/url?q=https%3A%2F%2Fwww.khanacademy.org%2Fmath%2Falgebra-home%2Falg-exp-and-log%2Falg-logarithmic-scale%2Fv%2Frichter-scale&sa=D&sntz=1&usg=AOvVaw0QTocE-mJek-Hu-CM-LCLB>
 
-*Online Tools*
+# Online Tools
 
 Azimuth Project, WS <https://www.google.com/url?q=https%3A%2F%2Fwww.azimuthproject.org%2Fazimuth%2Fshow%2FHomePage&sa=D&sntz=1&usg=AOvVaw3CdnHWhFZAyWxwiQv9jFZd>
 
@@ -315,39 +315,39 @@ USGS, Dorian Dashboard, WS <https://www.google.com/url?q=https%3A%2F%2Fwebapps.u
 
 World Meteorological Organization Regional Specialized Meteorological Center, WP, WS
 
-*Cartography*
+# Cartography
 
 Open Street Map, WS <https://www.google.com/url?q=https%3A%2F%2Fwww.openstreetmap.org%2F&sa=D&sntz=1&usg=AOvVaw0pB-3gouLwtMfFP39bMPal>
 
 Worldwide Elevation Map Finder, WS <https://www.google.com/url?q=https%3A%2F%2Felevation.maplogs.com%2F&sa=D&sntz=1&usg=AOvVaw2AZ3zHPHXicJe6DA3ty12Q>
 
-*Geoscience*
+# Geoscience
 
-/BR/
+BR
 
 Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis Ibama, Ministério do Meio Ambiente, WS <http://www.google.com/url?q=http%3A%2F%2Fibama.gov.br%2F&sa=D&sntz=1&usg=AOvVaw2-EGfraWLLlWUjQcicw3ZY>
 
 Instituto Chico Mendes de Conservação da Biodiversidade, ICMBio, Ministério do Meio Ambiente, WS <http://www.google.com/url?q=http%3A%2F%2Fwww.icmbio.gov.br%2Fportal%2F&sa=D&sntz=1&usg=AOvVaw3wi6qhiIh6C2-I7Qs8sPiV>
 
-/DE/
+DE
 
 Potsdam Institute, TW <https://www.google.com/url?q=https%3A%2F%2Ftwitter.com%2FPIK_Climate&sa=D&sntz=1&usg=AOvVaw2_gWAIzYJBCRhC7Q-mIVYC>, WS <https://www.google.com/url?q=https%3A%2F%2Fwww.pik-potsdam.de%2F&sa=D&sntz=1&usg=AOvVaw3wH9DSWv6UPx2E5Y4rIDFs>
 
-/EU/
+EU
 
 European Geosciences Union EGU, TW <https://www.google.com/url?q=https%3A%2F%2Ftwitter.com%2FEuroGeosciences&sa=D&sntz=1&usg=AOvVaw0s61j1Cwc7DLABpdMXB882>, WS <https://www.google.com/url?q=https%3A%2F%2Fwww.egu.eu%2Fimprint%2F&sa=D&sntz=1&usg=AOvVaw1kqW-T5V7yQk-8d0W3VTzV>
 
-/FR/
+FR
 
 Bureau de Recherches Géologiques et Minières, WP, WP <https://www.google.com/url?q=https%3A%2F%2Fen.wikipedia.org%2Fwiki%2FBureau_de_Recherches_G%25C3%25A9ologiques_et_Mini%25C3%25A8res&sa=D&sntz=1&usg=AOvVaw2bl4qXXR4ChAxCKlDLPqQg>
 
 Le Centre National de la Recherche Scientifique CNRS, TW <https://www.google.com/url?q=https%3A%2F%2Ftwitter.com%2FCNRS&sa=D&sntz=1&usg=AOvVaw3NICeUurvfyncAuzeu5R3r>
 
-/UfM/
+UfM
 
 Mediterranean Experts on Climate and Environmental Change MedEC, TW <https://www.google.com/url?q=https%3A%2F%2Ftwitter.com%2FMed_ECC&sa=D&sntz=1&usg=AOvVaw1pZowMCLLM_YgFOKV6IBQ_>, WS <http://www.google.com/url?q=http%3A%2F%2Fwww.medecc.org%2F&sa=D&sntz=1&usg=AOvVaw0pSaHt5yMWm9tnJUWD7UjJ>
 
-/UK/
+UK
 
 Center for Ecology and Hydrology CEH, TW <https://www.google.com/url?q=https%3A%2F%2Fwww.ceh.ac.uk%2F&sa=D&sntz=1&usg=AOvVaw3Ldv3NR0LX68DkhEWoOr0N>
 
@@ -357,7 +357,7 @@ British Geological Survey, TW <https://www.google.com/url?q=https%3A%2F%2Ftwitte
 
 Royal Geographical Society (with IBG), TW <https://www.google.com/url?q=https%3A%2F%2Ftwitter.com%2FRGS_IBG&sa=D&sntz=1&usg=AOvVaw1bDPr-oChQKtXV6uNGmEGu>
 
-/US/
+US
 
 Am Geophysical Union AGU, TW <https://www.google.com/url?q=https%3A%2F%2Ftwitter.com%2FtheAGU&sa=D&sntz=1&usg=AOvVaw0dnDmP87dY9w6qNbsR7Aju>, WS <https://www.google.com/url?q=https%3A%2F%2Fwww.agu.org%2F&sa=D&sntz=1&usg=AOvVaw0cdtaZ7FO-_QwMV0FI70AS>
 
@@ -440,7 +440,7 @@ Windy, TW <https://www.google.com/url?q=https%3A%2F%2Fwww.linkedin.com%2Fcompany
 
 Honest Government Ad | COP26 Climate Summit, 28 October 2021, thejuicemedia, YT <https://www.youtube.com/watch?v=QIyKmqEdgR4&ab_channel=thejuicemedia>
 
-*Terms*
+# Terms
 
 /*Core*/
 
