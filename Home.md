@@ -1,6 +1,6 @@
 Welcome to the Climate-Model wiki!
 
-Climate modelling. Climate accounting. 
+Climate modelling. Climate accounting. Planetary solvency.
 
 Assesing impacts using, to start with, the lenses of;
 * UN Sustainable Development Goals SDG's, 
