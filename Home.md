@@ -12,4 +12,4 @@ Assesing impacts using, to start with, the lenses of;
 * <todo: list others ... >
 
 References
-* Planetary Health Check, 2024, [WS](https://www.planetaryhealthcheck.org/storyblok-cdn/f/301438/x/a4efc3f6d5/planetaryhealthcheck2024_report.pdf)
+* Planetary Health Check, 2024, [PDF](https://www.planetaryhealthcheck.org/storyblok-cdn/f/301438/x/a4efc3f6d5/planetaryhealthcheck2024_report.pdf)
