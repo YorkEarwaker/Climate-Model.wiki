@@ -1,5 +1,7 @@
   Climate Mathematics
 
+<todo: investigate GitHub support for mathjax or other ml/js/ltx ... integration for representation of mathematics algorithems. >
+
 *What are climate mathematics?*
 
 Mathematics used in climate modelling, weather modelling, anthropogenic systems modeling, the interaction of earth geological systems and the anthopogenic systems. Earth, any planet, as a solar thermal collector, inward radiation, on a very large scale. Earth, any planet, as thermal distributor, outward radiation, on a very large scale.
