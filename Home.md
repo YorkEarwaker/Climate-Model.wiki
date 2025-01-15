@@ -16,5 +16,3 @@ References
 Papers
 * Weakening of the Atlantic Meridional Overturning Circulation driven by subarctic freshening since the mid-twentieth century, 18 November 2024, Pontes, G.M., Menviel, L.,  Nat. Geosci. 17, 1291–1298 (2024). [DOI](https://doi.org/10.1038/s41561-024-01568-1), ACCESS-ESM1.5 [GH](https://github.com/coecms/access-esm), ACCESS-OM2-025 [GH](https://github.com/COSIMA/access-om2),
 
-Reports
-* Planetary Health Check, 2024, [PDF](https://www.planetaryhealthcheck.org/storyblok-cdn/f/301438/x/a4efc3f6d5/planetaryhealthcheck2024_report.pdf)
