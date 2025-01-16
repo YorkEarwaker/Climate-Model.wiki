@@ -206,7 +206,7 @@ C_ p (dT_ i/dt) + F[T_ i - T_ s] = (1 - α_ i)S_ i - A - BT_ i
 
 ### Intermediate State
 
-Fireball earth, see Australia Q4 2019, Q1 2020, CA layton fire?, USA California LA Q1 2025, 
+Fireball earth, see Australia Q4 2019, Q1 2020, CA BC Lyyton Q2 2021, USA CA LA Q1 2025, 
 
 ## General Circulation Model GCM
 
