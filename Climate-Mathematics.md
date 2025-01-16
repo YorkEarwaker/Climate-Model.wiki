@@ -1,22 +1,21 @@
-  Climate Mathematics
-
-<todo: investigate GitHub support for mathjax or other ml/js/ltx ... integration for representation of mathematics algorithems. >
-
-*What are climate mathematics?*
+## What are climate mathematics?
 
 Mathematics used in climate modelling, weather modelling, anthropogenic systems modeling, the interaction of earth geological systems and the anthopogenic systems. Earth, any planet, as a solar thermal collector, inward radiation, on a very large scale. Earth, any planet, as thermal distributor, outward radiation, on a very large scale.
 
 Much of the content of this page are notes from an online course by Michael E Mann, or content from investigations inspired by said course, see climate references page for further details.
 
-*Climate Models*
+Climate Mathematics
 
-/*Energy Balance Model EBM*/
+<todo: investigate GitHub support for mathjax or other ml/js/ltx ... integration for representation of mathematics algorithems. >
+<todo: review headings, hierarchy is a bit muddled at present >
 
-Zero Dimensional EBM, 
+## Climate Models
 
-One Dimensional EBM, 
+Energy Balance Model EBM
+* Zero Dimensional EBM, 
+* One Dimensional EBM, 
 
-/*Zero Dimensional EBM*/
+### Zero Dimensional EBM
 
 (1 - α) · S / 4
 
@@ -134,11 +133,11 @@ s = 3K
 
 s=3.7Wm--2/[1.25W/m-2K-1]=2.96KS=3.7Wm-2/[1.25W/m-2K-1]=2.96K, i.e. ≈ 3K - confirm this is true, need additional sources
 
-/*One Dimensional Model*/
+### One Dimensional Model
 
 Latitudinal degree of freedom.
 
-/Zero dimensional grey body model/
+## Zero dimensional grey body model
 
 C dT_ s/dt = [S(1 - α)/4] - A - BT_ s
 
@@ -164,7 +163,7 @@ B = some value W/m^2 K^-1
 
 BT_ s = B times the surface temperature
 
-/Latitude band radiation and energy balance/
+### Latitude band radiation and energy balance
 
 Heat is synchronous by longitude but variable by latitude
 
@@ -180,7 +179,7 @@ S_ i = incoming solar radiation for a specific latitude zone, greater nearer the
 
 heat advection = meridional heat transport, the transfer of heat between equator and polls through gyres, driven by atmospheric winds, and ocean currents, driven by thermohaline circulation
 
-/Lateral heat advection/
+### Lateral heat advection
 
 Motions of atmosphere and ocean systems, the transfer from hotter to colder regions and the transfer from colder to hotter regions
 
@@ -200,17 +199,16 @@ Final form of one dimensional EBM
 
 C_ p (dT_ i/dt) + F[T_ i - T_ s] = (1 - α_ i)S_ i - A - BT_ i
 
-/*Multiple Steady States*/
+## Multiple Steady States
 
-Snowball earth
+* Snowball earth
+* Temperate earth
 
-Temperate earth
+### Intermediate State
 
-/Intermediate State/
+Fireball earth, see Australia Q4 2019, Q1 2020, CA layton fire?, USA California LA Q1 2025, 
 
-Fireball earth, see Australia Q4 2019, Q1 2020
-
-/*General Circulation Model GCM*/
+## General Circulation Model GCM
 
 Attempt to describe full three dimensional geometry model of the atmosphere and climate system, including chemistry of green house gases and other components of the atmosphere, radiative transfer, dynamics, thermodynamics, physics equations, hydrological cycle, cryosphere, terrestrial biosphere, ocean carbon cycle and flux with atmosphere, ...
 
@@ -230,7 +228,7 @@ Taking only CS into account global average temperature rise circa three degrees 
 
 Taking CS and ESS into account global average temperature rise circa four point five Celsius 4.5°C over next millennia, possibly just centuries, for ECS doubling of CO2 from pre industrial levels 280ppm to 560ppm
 
-/*Emission Scenarios*/
+## Emission Scenarios
 
 Time consistent forcing scenarios of anthropogenic induced green house gas global warming.
 
@@ -278,7 +276,7 @@ However anthropogenic climate change also produces aerosols, sulphates and other
 
 To stabilise below an increase twice the pre industrial levels emissions must peak 2020 - 2030 and be brought eighty percent 80% below 1990 levels by 2050.
 
-/*Surface Temperature Projections*/
+## Surface Temperature Projections
 
 Scenario uncertainty, range and mean
 
@@ -330,7 +328,7 @@ Increased heat and increased drought drives increased wildfire events. Soil mois
 
 As the jet steam slows due to decreasing temperature contrasts it creates great meanders and bows corresponding to high pressure events which lead to heat drought wildfire and low pressure events which lead to precipitation. The instability of the jet stream causes these meanders to linger over specific regions for longer and so corresponding effects for highs and lows increases leading to the increase in extreme weather events. 
 
-/*Ecosystems and Feedbacks*/
+## Ecosystems and Feedbacks
 
 Carbon Cycle Feedbacks
 
@@ -340,9 +338,9 @@ Impacts on anthropogenic systems. Impacts on geological systems. Impacts on the 
 
 Security concerns, mass migration, 
 
-/*Mitigation*/
+## Mitigation
 
-/Geo Engineering/
+### Geo Engineering
 
 Moral Hazard, excuse to keep on pumping hydro carbon fossil fuels and not tackle fossil fuel root cause 
 
@@ -366,27 +364,24 @@ Solar Radiation Management, one of the worse options, block suns short wave radi
 
 Iron Fertilisation of Oceans, greater biological activity in upper layer of oceans, but tests reveal likely no net transport of carbon to deep ocean and ocean floor, may cause red tides by favouring poisonous algae, likely prohibitively expensive, 
 
-/Emissions Reduction/
+## Emissions Reduction
 
 Jevons paradox, where increased efficiency nevertheless leads to greater demand.
 
 Emissions reduction is the only viable way forward. Decrease carbon emissions by three 3 four 4 five 5 percent a year to ensure below dangerous two degree Celsius 2°C level.
 
-/Adaptation/
+## Adaptation
 
 Planned retreat. 
 
-*Terms*
+## Terms
 
-/*Core*/
+### Core
 
-Advection, [WP](https://en.wikipedia.org/wiki/Advection)
-
-Black Body, [WP](https://en.wikipedia.org/wiki/Black_body)
-
-Emissivity, [WP](https://en.wikipedia.org/wiki/Emissivity)
-
-Equilibrium Climate Sensitivity ECS, WP
+* Advection, [WP](https://en.wikipedia.org/wiki/Advection)
+* Black Body, [WP](https://en.wikipedia.org/wiki/Black_body)
+* Emissivity, [WP](https://en.wikipedia.org/wiki/Emissivity)
+* Equilibrium Climate Sensitivity ECS, WP
 
 Solar Constant, [WP](https://en.wikipedia.org/wiki/Solar_constant)
 
