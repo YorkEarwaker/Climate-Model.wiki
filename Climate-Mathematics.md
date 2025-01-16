@@ -6,8 +6,8 @@ Much of the content of this page are notes from an online course by Michael E Ma
 
 Climate Mathematics
 
-<todo: investigate GitHub support for mathjax or other ml/js/ltx ... integration for representation of mathematics algorithems. >
-<todo: review headings, hierarchy is a bit muddled at present >
+* <todo: investigate GitHub support for mathjax or other ml/js/ltx ... integration for representation of mathematics algorithems. >
+* <todo: review headings, hierarchy is a bit muddled at present >
 
 ## Climate Models
 
